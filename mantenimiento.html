@@ -32,7 +32,7 @@
 
 <!-- MARCA DE AGUA EN EL FONDO -->
 <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0 overflow-hidden">
-    <span class="text-[14vw] font-black text-zinc-950/40 tracking-tighter uppercase whitespace-nowrap">OFFLINE</span>
+    <span class="text-[14vw] font-black text-zinc-900/40 tracking-tighter uppercase whitespace-nowrap">FFLINE</span>
 </div>
 
 <!-- HEADER / BARRA DE ESTADO SUPERIOR -->
@@ -51,7 +51,7 @@
     </div>
     <div class="flex space-x-6 items-center">
         <span class="text-zinc-500">LOC: BOG / MDE // COLOMBIA</span>
-        <span class="bg-red-950 text-red-400 border border-red-900/50 px-2 py-0.5 rounded font-bold uppercase tracking-normal">[ SYS_LOCK: ACTIVE ]</span>
+        <span class="bg-zinc-800 text-neon underline border border-neon underline-900/50 px-2 py-0.5 rounded font-bold uppercase tracking-normal">[ SYS_LOCK: ACTIVE ]</span>
         <a href="mailto:soporte@kultstudio.co" class="hidden sm:inline text-zinc-500 hover:text-white transition-colors">CANAL EMERGENCIAS: <span class="text-neon underline">SOPORTE@KULTSTUDIO.CO</span></a>
     </div>
 </header>
@@ -61,6 +61,22 @@
 
     <!-- Textos principales -->
     <div class="space-y-4">
+        <!-- Texto de Código / 503 Service Unavailable -->
+        <div class="flex items-center gap-2 justify-center font-mono text-xs tracking-wider uppercase">
+            <!-- Cuadrado verde -->
+            <span class="w-2.5 h-2.5 bg-[#d4f902] block"></span>
+
+            <!-- Bloque de código con borde -->
+            <div class="border border-zinc-800 bg-zinc-900/50 px-2 py-1 text-[#d4f902]">
+                CÓDIGO // 503 SERVICE UNAVAILABLE
+            </div>
+
+            <!-- Texto secundario -->
+            <span class="text-zinc-400 pl-1">
+        [CIERRE TEMPORAL DE TIENDA]
+    </span>
+        </div>
+
         <h1 class="text-5xl md:text-7xl font-black tracking-tighter uppercase leading-[0.9] text-white">
             MODO<br>MANTENIMIENTO<br><span class="text-white">// SISTEMA</span> OFFLINE
         </h1>
@@ -69,9 +85,10 @@
         </p>
     </div>
 
+
     <!-- PANEL DE TELEMETRÍA (Agregado para cumplir con tu diseño exacto) -->
-    <div class="w-full max-w-2xl bg-zinc-950/90 border border-zinc-900 rounded text-left mono-text text-[11px] overflow-hidden shadow-2xl">
-        <div class="bg-zinc-900/50 px-4 py-2 text-[10px] text-zinc-500 border-b border-zinc-900 tracking-wider">
+    <div class="w-full max-w-2xl bg-zinc-950/90 border border-zinc-900 rounded text-right mono-text text-[11px] overflow-hidden shadow-2xl">
+        <div class="block w-full bg-zinc-900/50 px-4 py-2 text-[10px] text-zinc-500 border-b border-zinc-900 tracking-wider text-right.">
             TELEMETRÍA // ESTADO DEL SERVIDOR KULT_NODE_01
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 p-4 text-zinc-400">

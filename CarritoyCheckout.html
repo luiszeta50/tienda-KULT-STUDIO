@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KULT STUDIO // LAB - Pasarela de Pago</title>
+    <!-- Ruta corregida para tu estructura de carpetas -->
+    <link rel="stylesheet" href="css/CarritoyCheckout.css">
+</head>
+<body>
+
+<!-- CABECERA DE LA TIENDA -->
+<header class="site-header">
+    <div class="header-container">
+        <div class="logo">KULT <span class="logo-sub">STUDIO // LAB</span></div>
+        <nav class="nav-links">
+            <a href="index.html">Colección</a>
+            <a href="fichadeproductos.html">Novedades</a>
+            <a href="#">Gráficas</a>
+            <a href="#">Oversized</a>
+            <a href="#">Tienda</a>
+        </nav>
+        <div class="header-right">
+            <span class="search-icon">🔍 Buscar prendas...</span>
+            <span class="cart-status">Cart <span class="cart-count">02</span></span>
+        </div>
+    </div>
+    <div class="secure-bar">
+        ■ PASARELA DE PAGO SEGURA // V.4.02 <span class="session-id">SESIÓN ID: #KXT-99216</span>
+        <div class="steps-indicator">
+            <span>01 Identificación</span>
+            <span class="active-step">02 Logística & Pago</span>
+            <span>03 Confirmación</span>
+        </div>
+    </div>
+</header>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<main class="checkout-layout">
+
+    <!-- COLUMNA IZQUIERDA: FORMULARIOS DE PAGO Y ENVÍO -->
+    <section class="forms-column">
+
+        <!-- Bloque de Pago Rápido Express -->
+        <div class="express-checkout-box">
+            <span class="express-label">⚡ Pago Rápido Express</span>
+            <div class="express-buttons">
+                <button class="btn-express"> Apple Pay</button>
+                <button class="btn-express">G-Pay</button>
+                <button class="btn-express">PayPal</button>
+            </div>
+        </div>
+
+        <!-- Sección 01: Datos de Entrega -->
+        <div class="form-section-card">
+            <h2 class="section-title"><span class="step-num">01</span> Datos de Entrega y Envío</h2>
+            <div class="form-grid">
+                <div class="input-wrapper full-width">
+                    <label>Correo Electrónico (Recepción de Factura & Tracking)</label>
+                    <input type="email" value="alex.vanguard@kult-archive.net" placeholder="correo@ejemplo.com">
+                </div>
+                <div class="input-wrapper">
+                    <label>Nombre</label>
+                    <input type="text" value="Alejandro" placeholder="Tu nombre">
+                </div>
+                <div class="input-wrapper">
+                    <label>Apellidos</label>
+                    <input type="text" value="García Soler" placeholder="Tus apellidos">
+                </div>
+                <div class="input-wrapper full-width">
+                    <label>Dirección de Entrega</label>
+                    <input type="text" value="Calle 85 # 11-53, Chapinero" placeholder="Dirección completa, apto, bloque">
+                </div>
+                <div class="input-wrapper">
+                    <label>Departamento / Región</label>
+                    <input type="text" value="Cundinamarca / Bogotá" placeholder="Estado o Departamento">
+                </div>
+                <div class="input-wrapper">
+                    <label>Ciudad / Municipio</label>
+                    <input type="text" value="Bogotá D.C." placeholder="Ciudad">
+                </div>
+                <div class="input-wrapper">
+                    <label>País / Territorio</label>
+                    <input type="text" value="Colombia (CO)" placeholder="País">
+                </div>
+                <div class="input-wrapper">
+                    <label>Celular (Para Notificaciones SMS / WhatsApp)</label>
+                    <input type="tel" value="+57 310 448 2090" placeholder="Número de móvil">
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 02: Logística de Envío -->
+        <div class="form-section-card">
+            <h2 class="section-title"><span class="step-num">02</span> Logística de Envío</h2>
+
+            <div class="shipping-method active">
+                <div class="method-details">
+                    <span class="method-name">Envío Estándar Nacional (2-4 Días Hábiles)</span>
+                    <p class="method-description">Envío gratis a toda Colombia con guía de rastreo y firma electrónica de entrega.</p>
+                </div>
+                <span class="method-badge badge-free">Gratis</span>
+            </div>
+
+            <div class="shipping-method">
+                <div class="method-details">
+                    <span class="method-name">Courier Express Prioritario (Mismo Día / 24h)</span>
+                    <p class="method-description">Entrega express prioritaria motorizada antes de las 19:00 garantizada.</p>
+                </div>
+                <span class="method-price">$18.000 COP</span>
+            </div>
+        </div>
+
+        <!-- Sección 03: Medios de Pago -->
+        <div class="form-section-card">
+            <h2 class="section-title"><span class="step-num">03</span> Medios de Pago Seguros</h2>
+
+            <div class="payment-tabs">
+                <button class="tab-btn">PSE Débito</button>
+                <button class="tab-btn active">Tarjetas Cr/Db</button>
+                <button class="tab-btn">Nequi / Daviplata</button>
+                <button class="tab-btn">Addi (3 Cuotas)</button>
+            </div>
+
+            <div class="form-grid">
+                <div class="input-wrapper full-width">
+                    <label>Número de Tarjeta</label>
+                    <input type="text" value="4532 •••• •••• 8821" placeholder="0000 0000 0000 0000">
+                </div>
+                <div class="input-wrapper">
+                    <label>Caducidad (MM/AA)</label>
+                    <input type="text" value="11/27" placeholder="MM/AA">
+                </div>
+                <div class="input-wrapper">
+                    <label>CVC / CVV</label>
+                    <input type="password" value="923" placeholder="000">
+                </div>
+                <div class="input-wrapper full-width">
+                    <label>Nombre del Titular de la Tarjeta</label>
+                    <input type="text" value="ALEJANDRO GARCÍA SOLER" placeholder="Como aparece en la tarjeta">
+                </div>
+            </div>
+
+            <div class="payment-disclaimer">
+                <span>⚡ Paga en 3 cuotas mensuales de $146.400 COP sin interés ni papeleos.</span>
+            </div>
+        </div>
+
+        <!-- Footer de Confianza -->
+        <div class="trust-footer">
+            <div>🔒 Pago Encriptado SSL 256-Bit</div>
+            <div>🛡️ Garantía de Devolución 30 Días</div>
+        </div>
+
+    </section>
+
+    <!-- COLUMNA DERECHA: RESUMEN FIJO DEL PEDIDO -->
+    <aside class="summary-column">
+        <div class="summary-sticky-card">
+            <div class="summary-header">
+                <h3>Resumen del Pedido</h3>
+                <span class="items-count">2 Artículos [Editar]</span>
+            </div>
+
+            <!-- Lista de Productos -->
+            <div class="products-list">
+
+                <!-- Producto 1 -->
+                <div class="product-item">
+                    <div class="product-thumbnail">
+                        <div class="placeholder-art">✦</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h4 class="product-name">Neo-Tokyo Acid Wash Tee</h4>
+                            <button class="btn-remove">×</button>
+                        </div>
+                        <span class="product-meta">Talla: <strong class="white-text">L</strong> | Color: <strong class="white-text">Grafito</strong></span>
+                        <div class="product-qty-price">
+                            <div class="qty-selector">
+                                <button class="qty-btn">−</button>
+                                <span class="qty-val">1</span>
+                                <button class="qty-btn">+</button>
+                            </div>
+                            <span class="product-price">$249.000 COP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-item">
+                    <div class="product-thumbnail">
+                        <div class="placeholder-art">▲</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title-row">
+                            <h4 class="product-name">System Crash Oversized Tee</h4>
+                            <button class="btn-remove">×</button>
+                        </div>
+                        <span class="product-meta">Talla: <strong class="white-text">M</strong> | Color: <strong class="white-text">Negro Obsidiana</strong></span>
+                        <div class="product-qty-price">

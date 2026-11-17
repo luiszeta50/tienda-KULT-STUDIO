@@ -103,23 +103,26 @@
                 <span class="w-2 h-2 bg-neon"></span>
                 <span>Datos de Registro</span>
             </div>
-            <span class="text-[10px] text-zinc-600 mono-text">[BOG/MDE/CLO/BAQ]</span>
+            <span class="text-[10px] text-zinc-500 mono-text">[BOG/MDE/CLO/BAQ]</span>
         </div>
 
-        <form class="space-y-5 text-xs mono-text">
-            <!-- Nombres y Apellidos -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="space-y-2">
-                    <label class="text-zinc-400 uppercase">Nombres *</label>
-                    <input type="text" placeholder="Ej. Mateo" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
-                </div>
-                <div class="space-y-2">
-                    <label class="text-zinc-400 uppercase">Apellidos *</label>
-                    <input type="text" placeholder="Ej. Restrepo Cruz" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
-                </div>
-            </div>
 
-            <!-- Correo Electrónico -->
+            <form id="registroForm" class="space-y-5 text-xs mono-text">
+                <!-- Nombres y Apellidos -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="space-y-2">
+                        <label class="text-zinc-400 uppercase">Nombres *</label>
+                        <!-- CORREGIDO: Se cerró la clase con " y la etiqueta con > -->
+                        <input type="text" placeholder="Ej. Mateo" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-zinc-400 uppercase">Apellidos *</label>
+                        <input type="text" placeholder="Ej. Restrepo Cruz" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
+                    </div>
+                </div>
+
+
+                <!-- Correo Electrónico -->
             <div class="space-y-2">
                 <label class="text-zinc-400 uppercase">Correo Electrónico *</label>
                 <input type="email" placeholder="identidad@dominio.co" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
@@ -150,11 +153,11 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div class="space-y-2">
                     <label class="text-zinc-400 uppercase">Contraseña Segura *</label>
-                    <input type="password" placeholder="••••••••••••" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
+                    <input id="regPassword" type="password" placeholder="••••••••••••" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon" required>
                 </div>
                 <div class="space-y-2">
                     <label class="text-zinc-400 uppercase">Confirmar Contraseña *</label>
-                    <input type="password" placeholder="••••••••••••" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon">
+                    <input id="regPasswordConfirm" type="password" placeholder="••••••••••••" class="w-full bg-black border border-zinc-800 rounded p-3 text-white placeholder-zinc-700 focus:outline-none focus:border-neon" required>
                 </div>
             </div>
 
@@ -174,12 +177,12 @@
                     <span class="text-zinc-400">Talla Habitual de Preferencia (Pre-Reserva Automática)</span>
                     <span class="text-neon">[CUPO 1 UNIDAD]</span>
                 </div>
-                <div class="grid grid-cols-5 gap-2 text-center text-xs font-bold">
-                    <button type="button" class="border border-zinc-800 bg-black hover:border-zinc-700 p-3 rounded transition-colors">S</button>
-                    <button type="button" class="bg-neon text-black p-3 rounded font-black">M</button>
-                    <button type="button" class="border border-zinc-800 bg-black hover:border-zinc-700 p-3 rounded transition-colors">L</button>
-                    <button type="button" class="border border-zinc-800 bg-black hover:border-zinc-700 p-3 rounded transition-colors">XL</button>
-                    <button type="button" class="border border-zinc-800 bg-black hover:border-zinc-700 p-3 rounded transition-colors">XXL</button>
+                <div class="grid grid-cols-5 gap-2 text-center text-[11px] font-bold">
+                    <div class="talla-btn border border-zinc-800 py-2.5 cursor-pointer bg-black text-zinc-500 hover:border-zinc-500">S</div>
+                    <div class="talla-btn border border-neon py-2.5 cursor-pointer bg-neon text-black font-bold">M</div>
+                    <div class="talla-btn border border-zinc-800 py-2.5 cursor-pointer bg-black text-zinc-500 hover:border-zinc-500">L</div>
+                    <div class="talla-btn border border-zinc-800 py-2.5 cursor-pointer bg-black text-zinc-500 hover:border-zinc-500">XL</div>
+                    <div class="talla-btn border border-zinc-800 py-2.5 cursor-pointer bg-black text-zinc-500 hover:border-zinc-500">XXL</div>
                 </div>
             </div>
 
@@ -207,10 +210,10 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[10px] font-bold uppercase tracking-wider">
                 <button type="button" class="border border-zinc-800 bg-black hover:bg-zinc-900 py-3 rounded flex items-center justify-center space-x-2 transition-colors">
-                    <span>Google Accreditation</span>
+                    <span>🅶Google Accreditation</span>
                 </button>
                 <button type="button" class="border border-zinc-800 bg-black hover:bg-zinc-900 py-3 rounded flex items-center justify-center space-x-2 transition-colors">
-                    <span>Apple Passport</span>
+                    <span>🍏Apple Passport</span>
                 </button>
             </div>
 
@@ -227,9 +230,17 @@
     <div class="flex space-x-4 font-bold">
         <span class="text-neon">EDICIÓn LIMITADA</span>
         <span>•</span>
-        <span class="text-white">SEGURIDAD ACTIVA</span>
+        <span class="text-neon">SEGURIDAD ACTIVA</span>
     </div>
 </footer>
 
+    <!-- Colocar justo al final del documento -->
+    <script src="js/registro.js"></script>
+</form>
 </body>
 </html>
+
+
+
+
+

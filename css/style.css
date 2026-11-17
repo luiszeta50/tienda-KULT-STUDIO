@@ -11,12 +11,12 @@
 
 body {
     font-family: 'JetBrains Mono', monospace !important;
-    background-color: #121212 !important;
+    background-color: #0d0d0d !important; /* Un tono más oscuro real como el de la imagen */
     color: #ffffff !important;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-between: space-between;
+    justify-content: space-between; /* Corregido: antes decía 'justify-between' que es inválido en CSS nativo */
     padding: 24px;
     text-transform: uppercase;
 }
@@ -25,7 +25,7 @@ body {
    ESTRUCTURA Y DISEÑO EN COLUMNAS (GRID)
    ========================================================================== */
 .main-container {
-    max-w: 1200px;
+    max-width: 1200px; /* Corregido: antes decía 'max-w' */
     width: 100%;
     margin: auto;
     display: grid;
@@ -37,7 +37,7 @@ body {
 
 @media (min-width: 768px) {
     .main-container {
-        grid-template-cols: 1fr 1fr; /* Divide la pantalla en dos columnas perfectas */
+        grid-template-cols: 1fr 1fr;
     }
 }
 
@@ -73,15 +73,6 @@ body {
     width: 100%;
 }
 
-.input-icon {
-    position: absolute;
-    left: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #4b5563;
-    font-size: 14px;
-}
-
 .terminal-input {
     width: 100%;
     background-color: #000000 !important;
@@ -90,7 +81,7 @@ body {
     padding: 12px 12px 12px 35px;
     font-size: 13px;
     font-family: 'JetBrains Mono', monospace;
-    text-transform: none; /* Mantiene minúsculas en el correo */
+    text-transform: none;
 }
 
 .terminal-input:focus {
@@ -119,55 +110,22 @@ body {
     transition: background-color 0.2s;
 }
 
-.btn-neon:hover {
-    background-color: #b5e200 !important;
-}
-
-.oauth-container {
-    display: grid;
-    grid-template-cols: 1fr 1fr;
-    gap: 16px;
-}
-
-.btn-oauth {
-    background-color: #000000 !important;
-    border: 1px solid #27272a !important;
-    color: #ffffff !important;
-    padding: 12px;
-    font-size: 10px;
-    font-weight: 700;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-}
-
-.btn-oauth:hover {
-    background-color: #18181b !important;
-    border-color: #a1a1aa !important;
-}
-
 /* ==========================================================================
    TEXTOS Y UTILIDADES DE COLOR
    ========================================================================== */
 .text-neon { color: #ccff00 !important; }
 .text-gray { color: #888888 !important; }
-.text-dark-gray { color: #444444 !important; }
 
-.header-top, .footer-bottom {
+.header-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
     font-size: 10px;
     letter-spacing: 0.15em;
     color: #555555;
-    border-color: #27272a;
     padding: 15px 0;
+    border-bottom: 1px solid #27272a; /* Corregido: antes decía 'border-b' */
 }
-
-.header-top { border-b: 1px solid #27272a; }
-.footer-bottom { border-t: 1px solid #27272a; margin-top: 30px; }
 
 .title-large {
     font-size: 42px;
@@ -178,21 +136,54 @@ body {
     margin: 15px 0;
 }
 
-.badge-online {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background-color: #ccff00;
-    box-shadow: 0 0 8px #ccff00;
-    display: inline-block;
+/* ==========================================================================
+   SOPORTE PARA CLASES INYECTADAS (COMPATIBILIDAD TAILWIND AD-HOC)
+   ========================================================================== */
+
+/* Bloque Registro "Crear Cuenta Nueva" */
+.border-zinc-800 { border: 1px solid #27272a !important; }
+.bg-\[\#121212\] { background-color: #121212 !important; }
+.bg-\[\#16161a\] { background-color: #16161a !important; }
+.p-4 { padding: 16px !important; }
+.px-3 { padding-left: 12px !important; padding-right: 12px !important; }
+.py-2 { padding-top: 8px !important; padding-bottom: 8px !important; }
+.flex { display: flex !important; }
+.justify-between { justify-content: space-between !important; }
+.items-center { align-items: center !important; }
+.max-w-xl { max-width: 576px !important; }
+.mx-auto { margin-left: auto !important; margin-right: auto !important; }
+.w-full { width: 100% !important; }
+.mb-8 { margin-bottom: 32px !important; }
+.normal-case { text-transform: none !important; }
+.text-gray-500 { color: #71717a !important; }
+.text-gray-400 { color: #a1a1aa !important; }
+.text-gray-600 { color: #52525b !important; }
+.font-bold { font-weight: 700 !important; }
+
+/* Barra de Datos Inferior y Footer */
+.max-w-6xl { max-width: 1152px !important; }
+.grid-cols-2 { display: grid !important; grid-template-cols: repeat(2, minmax(0, 1fr)) !important; }
+.gap-4 { gap: 16px !important; }
+.tracking-widest { letter-spacing: 0.15em !important; }
+.border-t { border-top: 1px solid !important; }
+.border-zinc-900 { border-color: #18181b !important; }
+.pt-4 { padding-top: 16px !important; }
+.pt-3 { padding-top: 12px !important; }
+.mt-4 { margin-top: 16px !important; }
+.text-right { text-align: right !important; }
+.flex-col { flex-direction: column !important; }
+.space-x-1 > * + * { margin-left: 4px !important; }
+
+/* Ajustes Responsivos para las barras inferiores */
+@media (min-width: 768px) {
+    .md\:grid-cols-4 { grid-template-cols: repeat(4, minmax(0, 1fr)) !important; }
+    .md\:text-center { text-align: center !important; }
 }
 
-.list-benefits {
-    list-style: none;
-    margin-top: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    text-transform: none;
-    color: #a1a1aa;
+@media (min-width: 640px) {
+    .sm\:flex-row { flex-direction: row !important; }
+    .sm\:mb-0 { margin-bottom: 0 !important; }
 }
+
+
+
