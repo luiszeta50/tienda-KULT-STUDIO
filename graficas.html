@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KULT STUDIO // LAB - Gr&aacute;ficas</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Enlace exacto a tu archivo CSS de gráficas -->
+    <link rel="stylesheet" href="css/graficas.css">
+</head>
+<body>
+
+<!-- 1. BARRA SUPERIOR DE SISTEMA -->
+<div class="kult-sys-bar mono">
+    <div class="kult-sys-status">
+        <span class="kult-sys-dot"></span>
+        <span>SYSTEM // ONLINE</span>
+    </div>
+    <div class="kult-sys-promo">
+        DROP 04 / ONLINE EXCLUSIVE &nbsp;&bull;&nbsp; WORLDWIDE SHIPPING &nbsp;&bull;&nbsp; LIMITED QUANTITIES
+    </div>
+    <div class="kult-sys-loc">
+        LOC: BOG // COLOMBIA &nbsp;<strong>V.4.02</strong>
+    </div>
+</div>
+
+<!-- 2. BARRA DE NAVEGACIÓN PRINCIPAL -->
+<header class="kult-navbar">
+    <div class="kult-nav-left">
+        <a href="index.html" class="kult-brand">
+            <div class="kult-brand-box mono">KULT</div>
+            <div class="kult-brand-info">
+                <span class="kult-brand-title">KULT</span>
+                <span class="kult-brand-sub mono">STUDIO // LAB</span>
+            </div>
+        </a>
+
+        <ul class="kult-nav-menu mono">
+            <li><a href="coleccion.html">COLECCI&Oacute;N</a></li>
+            <li><a href="#">NOVEDADES</a></li>
+            <li><a href="graficas.html" class="active">GR&Aacute;FICAS</a></li>
+            <li><a href="#">OVERSIZED</a></li>
+            <li><a href="#">TIENDA</a></li>
+            <li><a href="#">EDITORIAL</a></li>
+        </ul>
+    </div>
+
+    <div class="kult-nav-right">
+        <div class="kult-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="kult-search-input" class="mono" placeholder="BUSCAR PRENDAS...">
+            <span class="kult-search-kbd mono">&#8984;K</span>
+        </div>
+
+        <button type="button" class="kult-curr-btn mono">COP</button>
+
+        <button type="button" class="kult-wish-btn" title="Favoritos">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="kult-wish-badge mono">0</span>
+        </button>
+
+        <button type="button" class="kult-cart-btn mono" onclick="window.location.href='CarritoyCheckout.html'">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span>CARRITO</span>
+            <span class="kult-cart-count">02</span>
+        </button>
+    </div>
+</header>
+
+<!-- 3. HERO DE GRÁFICAS // ARTE & SERIGRAFÍA -->
+<section class="graficas-hero">
+    <nav class="breadcrumb-nav mono">
+        <a href="index.html">INICIO</a> &nbsp;/&nbsp; <a href="coleccion.html">COLECCI&Oacute;N</a> &nbsp;/&nbsp; <span>CAMISETAS GR&Aacute;FICAS &amp; ARTE SERIGR&Aacute;FICO</span>
+    </nav>
+
+    <div class="subdivision-tag mono">
+        <span class="kult-sys-dot"></span>
+        <span>SUB-DIVISION: SPECIMEN SERIGRAPHY LAB</span>
+    </div>
+
+    <div class="hero-main-row">
+        <h1 class="hero-massive-title">
+            GR&Aacute;FICAS<br>
+            <span class="neon-slash">//</span> ARTE &amp;<br>
+            SERIGRAF&Iacute;A
+        </h1>
+
+        <div class="hero-right-desc">
+            <p>
+                Estampados de alto gramaje, serigraf&iacute;a puff tridimensional, tintas plastisol multicapa y tratamientos al &aacute;cido. Cada dise&ntilde;o es una tirada limitada numerada confeccionada en Colombia.
+            </p>
+            <div class="hero-tiradas-row mono">
+                <span class="tiradas-neon">[TIRADAS: 60-120 UND]</span>
+                <span class="tiradas-gray">ENV&Iacute;OS A TODO EL PA&Iacute;S</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barra de filtros por técnica gráfica -->
+    <div class="graficas-filter-bar mono">
+        <div class="category-pills">
+            <button type="button" class="pill-btn active">TODAS LAS GR&Aacute;FICAS (18)</button>
+            <button type="button" class="pill-btn">PUFF INK 3D</button>
+            <button type="button" class="pill-btn">ACID WASH &amp; DISCHARGE</button>
+            <button type="button" class="pill-btn">CIBERN&Eacute;TICA // SUB-CULTURA</button>
+            <button type="button" class="pill-btn">TIPOGRAF&Iacute;A T&Eacute;CNICA</button>
+        </div>
+
+        <div class="filter-bar-right">
+            <div class="avail-indicator">
+                <span class="avail-dot"></span>
+                <span>18 PIEZAS DISPONIBLES EN COLOMBIA</span>
+            </div>
+
+            <div class="sort-dropdown-wrap">
+                <label for="graficas-sort">ORDENAR:</label>
+                <select id="graficas-sort">
+                    <option value="recientes">M&Aacute;S RECIENTES</option>
+                    <option value="menor-precio">PRECIO: MENOR A MAYOR</option>
+                    <option value="mayor-precio">PRECIO: MAYOR A MENOR</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 4. ANATOMÍA DE LA GRÁFICA -->
+<section class="anatomy-section">
+    <div class="anatomy-header">
+        <div>
+            <span class="anatomy-eyebrow mono">[PROTOCOLO DE PRODUCCI&Oacute;N // TALLER BOGOT&Aacute;]</span>
+            <h2 class="anatomy-title">ANATOM&Iacute;A DE LA GR&Aacute;FICA</h2>
+        </div>
+        <p class="anatomy-subtitle mono">
+            MANIPULACI&Oacute;N ARTESANAL DE POL&Iacute;MEROS TERMO-REACTIVOS, CURADO LENTO Y PIGMENTOS INDUSTRIALES INSOLUBLES.
+        </p>
+    </div>
+
+    <div class="anatomy-grid">
+        <!-- Tarjeta 01 -->
+        <article class="anatomy-card">
+            <div>
+                <div class="ac-top">
+                    <span class="ac-num mono">01</span>
+                    <span class="ac-tag mono">ESPUMADO 3MM</span>
+                </div>
+                <h3 class="ac-title">SERIGRAF&Iacute;A PUFF 3D</h3>
+                <p class="ac-desc">
+                    Relieve t&aacute;ctil de hasta 3mm generado por microc&aacute;psulas de aire termoexpansibles. Curado en t&uacute;nel infrarrojo a 165&deg;C para una densidad p&eacute;trea indeleble al tacto.
+                </p>
+            </div>
+            <div class="ac-footer mono">
+                <span>RESISTENCIA AL LAVADO</span>
+                <span>ALTO IMPACTO</span>
+            </div>
+        </article>
+
+        <!-- Tarjeta 02 -->
+        <article class="anatomy-card">
+            <div>
+                <div class="ac-top">
+                    <span class="ac-num mono">02</span>
+                    <span class="ac-tag mono">10 PASADAS</span>
+                </div>
+                <h3 class="ac-title">MULTICAPA PLASTISOL</h3>
+                <p class="ac-desc">
+                    Hasta 10 pasadas de tinta sobre 280-350 GSM de algod&oacute;n peinado. Saturaci&oacute;n absoluta sin migraci&oacute;n de color, con acabado brillante industrial y m&aacute;xima agudeza vectorial.
+                </p>
+            </div>
+            <div class="ac-footer mono">
+                <span>BASE TEXTIL</span>
+                <span>280-350 GSM</span>
+            </div>
+        </article>
+
+        <!-- Tarjeta 03 -->
+        <article class="anatomy-card">
+            <div>
+                <div class="ac-top">
+                    <span class="ac-num mono">03</span>
+                    <span class="ac-tag mono">DISCHARGE RAW</span>
+                </div>
+                <h3 class="ac-title">DEGRAD&Eacute; &Aacute;CIDO</h3>
+                <p class="ac-desc">
+                    Lavados enzim&aacute;ticos artesanales con sales corrosivas. La tinta reemplaza qu&iacute;micamente el tinte de la fibra vegetal, garantizando que cada pieza sea un artefacto crom&aacute;tico irrepetible.
+                </p>
+            </div>
+            <div class="ac-footer mono">
+                <span>VARIACI&Oacute;N POR PRENDA</span>
+                <span>100% SINGULAR</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<script>
+    // Interactividad básica para los botones de filtro (pills)
+    const pills = document.querySelectorAll('.pill-btn');
+    pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+            pills.forEach(p => p.classList.remove('active'));
+            pill.classList.add('active');
+        });
+    });
+
+    // Atajo Ctrl+K / Cmd+K para el buscador
+    document.addEventListener('keydown', function(e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            document.getElementById('kult-search-input').focus();
+        }
+    });
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+<!-- 5. ARCHIVADOS ACTIVOS (GRID DE CAMISETAS GRÁFICAS) -->
+<section class="archivados-section">
+    <div class="archivados-header">
+        <div class="archivados-title-wrap">
+            <h2 class="archivados-title">ARCHIVADOS ACTIVOS</h2>
+            <span class="archivados-count mono">(06 DISPONIBLES DE 18)</span>
+        </div>
+
+        <div class="archivados-currency mono">
+            MONEDA DE PAGO: <span>COP ($)</span> // ENV&Iacute;O NACIONAL
+        </div>
+    </div>
+
+    <div class="archivados-grid">
+
+        <!-- Tarjeta 1 -->
+        <article class="arch-card">
+            <div class="arch-media">
+                <span class="arch-top-badge arch-badge-neon mono">TIEMPO LIMITADO</span>
+                <img src="../img/imageyy.jpg" alt="System Crash Heavy Tee">
+                <div class="arch-bottom-tags mono">
+                    <span class="arch-tag-gsm">300 GSM</span>
+                    <span class="arch-tag-tech">PUFF INK 3D</span>
+                </div>
+            </div>
+            <div class="arch-body">
+                <div>
+                    <div class="arch-sku-row mono">
+                        <span class="arch-sku">SKU: KLT-GRF-01</span>
+                        <span class="arch-stock">12 UNDS RESTANTES</span>
+                    </div>
+                    <h3 class="arch-title">SYSTEM CRASH HEAVY TEE</h3>
+                    <p class="arch-desc">
+                        Serigraf&iacute;a puff verde ne&oacute;n t&aacute;ctil sobre algod&oacute;n pesado de 300 GSM en negro reactivo.
+                    </p>
+                </div>
+                <div class="arch-footer">
+                    <div>
+                        <span class="arch-price-label mono">PRECIO</span>
+                        <span class="arch-price-val">$239.000 COP</span>
+                    </div>
+                    <button type="button" class="arch-btn-buy mono" onclick="window.location.href='fichadeproductos.html'">COMPRAR AHORA</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="arch-card">
+            <div class="arch-media">
+                <span class="arch-top-badge arch-badge-dark mono">ACID ENZYME</span>
+                <img src="../img/imageaq.jpg" alt="Neo-Tokyo Acid Wash Tee">
+                <div class="arch-bottom-tags mono">
+                    <span class="arch-tag-gsm">320 GSM</span>
+                    <span class="arch-tag-tech">BACKPRINT</span>
+                </div>
+            </div>
+            <div class="arch-body">
+                <div>
+                    <div class="arch-sku-row mono">
+                        <span class="arch-sku">SKU: KLT-GRF-02</span>
+                        <span class="arch-stock muted">EDICI&Oacute;N 90 UND</span>
+                    </div>
+                    <h3 class="arch-title">NEO-TOKYO ACID WASH TEE</h3>
+                    <p class="arch-desc">
+                        Arte ciberpunk serigrafiado en espalda con pigmento plata, tela de 320 GSM tratada al &aacute;cido.
+                    </p>
+                </div>
+                <div class="arch-footer">
+                    <div>
+                        <span class="arch-price-label mono">PRECIO</span>
+                        <span class="arch-price-val">$249.000 COP</span>
+                    </div>
+                    <button type="button" class="arch-btn-buy mono" onclick="window.location.href='fichadeproductos.html'">COMPRAR AHORA</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="arch-card">
+            <div class="arch-media">
+                <span class="arch-top-badge arch-badge-neon mono">REFLECTIVO 3M</span>
+                <img src="../img/imageu1.jpg" alt="Cybernetic Dissonance Tee">
+                <div class="arch-bottom-tags mono">
+                    <span class="arch-tag-gsm">350 GSM</span>
+                    <span class="arch-tag-tech">DOBLE CARA</span>
+                </div>
+            </div>
+            <div class="arch-body">
+                <div>
+                    <div class="arch-sku-row mono">
+                        <span class="arch-sku">SKU: KLT-GRF-03</span>
+                        <span class="arch-stock muted">POCO STOCK</span>
+                    </div>
+                    <h3 class="arch-title">CYBERNETIC DISSONANCE TEE</h3>
+                    <p class="arch-desc">
+                        Tipograf&iacute;a t&eacute;cnica frontal y posterior con tinta refractiva microesferizada de m&aacute;xima intensidad.
+                    </p>
+                </div>
+                <div class="arch-footer">
+                    <div>
+                        <span class="arch-price-label mono">PRECIO</span>
+                        <span class="arch-price-val">$279.000 COP</span>
+                    </div>
+                    <button type="button" class="arch-btn-buy mono" onclick="window.location.href='fichadeproductos.html'">COMPRAR AHORA</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 4 -->
+        <article class="arch-card">
+            <div class="arch-media">
+                <span class="arch-top-badge arch-badge-dark mono">PLASTISOL HD</span>
+                <img src="../img/imagem9.jpg" alt="Raw Archive Boxprint Tee">
+                <div class="arch-bottom-tags mono">
+                    <span class="arch-tag-gsm">290 GSM</span>
+                    <span class="arch-tag-tech">BOXPRINT</span>
+                </div>
+            </div>
+            <div class="arch-body">
+                <div>
+                    <div class="arch-sku-row mono">
+                        <span class="arch-sku">SKU: KLT-GRF-04</span>
+                        <span class="arch-stock muted">DROP CL&Aacute;SICO</span>
+                    </div>
+                    <h3 class="arch-title">RAW ARCHIVE BOXPRINT TEE</h3>
+                    <p class="arch-desc">
+                        Fotograf&iacute;a anal&oacute;gica de archivo estampada en alta densidad con 6 capas de plastisol mate.
+                    </p>
+                </div>
+                <div class="arch-footer">
+                    <div>
+                        <span class="arch-price-label mono">PRECIO</span>
+                        <span class="arch-price-val">$219.000 COP</span>
+                    </div>
+                    <button type="button" class="arch-btn-buy mono" onclick="window.location.href='fichadeproductos.html'">COMPRAR AHORA</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 5 -->
+        <article class="arch-card">
+            <div class="arch-media">
+                <span class="arch-top-badge arch-badge-neon mono">8 COLORES</span>
+                <img src="../img/imageml4.jpg" alt="Metropolis Hyper-Structure Tee">
+                <div class="arch-bottom-tags mono">
+                    <span class="arch-tag-gsm">310 GSM</span>
+                    <span class="arch-tag-tech">GEOMETR&Iacute;A</span>
+                </div>
+            </div>
+            <div class="arch-body">
+                <div>
+                    <div class="arch-sku-row mono">
+                        <span class="arch-sku">SKU: KLT-GRF-05</span>
+                        <span class="arch-stock muted">STOCK LIMITADO</span>
+                    </div>
+                    <h3 class="arch-title">METROPOLIS HYPER-STRUCTURE TEE</h3>
+                    <p class="arch-desc">
+                        Composici&oacute;n geom&eacute;trica brutalista a 8 tintas directas con detalles en microtrama de serigraf&iacute;a.
+                    </p>
+                </div>
+                <div class="arch-footer">
+                    <div>
+                        <span class="arch-price-label mono">PRECIO</span>
+                        <span class="arch-price-val">$259.000 COP</span>
+                    </div>
+                    <button type="button" class="arch-btn-buy mono" onclick="window.location.href='fichadeproductos.html'">COMPRAR AHORA</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 6 -->
+        <article class="arch-card">
+            <div class="arch-media">
+                <span class="arch-top-badge arch-badge-dark mono">TINTA AL AGUA</span>
+                <img src="../img/image310.jpg" alt="Binary Codex Gravure Tee">
+                <div class="arch-bottom-tags mono">
+                    <span class="arch-tag-gsm">330 GSM</span>
+                    <span class="arch-tag-tech">COLOR CRUDO</span>
+                </div>
+            </div>
+            <div class="arch-body">
+                <div>
+                    <div class="arch-sku-row mono">
+                        <span class="arch-sku">SKU: KLT-GRF-06</span>
+                        <span class="arch-stock muted">&Uacute;LTIMAS PIEZAS</span>
+                    </div>
+                    <h3 class="arch-title">BINARY CODEX GRAVURE TEE</h3>
+                    <p class="arch-desc">
+                        Grabado t&eacute;cnico en tinta ecol&oacute;gica a base de agua con textura cero tacto sobre base textil cruda.
+                    </p>
+                </div>
+                <div class="arch-footer">
+                    <div>
+                        <span class="arch-price-label mono">PRECIO</span>
+                        <span class="arch-price-val">$225.000 COP</span>
+                    </div>
+                    <button type="button" class="arch-btn-buy mono" onclick="window.location.href='fichadeproductos.html'">COMPRAR AHORA</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- Banner inferior: 12 modelos adicionales -->
+    <div class="arch-more-banner">
+        <div class="arch-more-left">
+            <div class="arch-more-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </div>
+            <div>
+                <span class="arch-more-title mono">12 MODELOS ADICIONALES EN ALMAC&Eacute;N</span>
+                <span class="arch-more-sub">Consulte inventario en tienda f&iacute;sica Bogot&aacute; o desbloquee el archivo completo online.</span>
+            </div>
+        </div>
+
+        <button type="button" class="arch-btn-expand mono">DESPLEGAR RESTO DEL CAT&Aacute;LOGO [12+]</button>
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 6. MACRO ARCHIVE // DETALLES -->
+<section class="macro-section">
+    <div class="macro-header">
+        <div>
+            <span class="macro-eyebrow mono">[MICROSCOP&Iacute;A &amp; RESOLUCI&Oacute;N TEXTIL]</span>
+            <h2 class="macro-title">MACRO ARCHIVE //<br>DETALLES</h2>
+        </div>
+        <p class="macro-subtitle mono">
+            ACERCAMIENTO T&Aacute;CTIL A LAS FORMULACIONES DE TINTA Y ETIQUETAS COSIDAS A MANO EN BOGOT&Aacute;.
+        </p>
+    </div>
+
+    <div class="macro-grid">
+        <!-- Detalle 01 -->
+        <article class="macro-card">
+            <div class="macro-img-box">
+                <img src="../img/imagemo7.jpg" alt="Detalle Puff 3MM">
+            </div>
+            <span class="macro-code mono">01 // DETALLE PUFF 3MM</span>
+            <p class="macro-desc">Expansi&oacute;n t&eacute;rmica de pol&iacute;mero</p>
+        </article>
+
+        <!-- Detalle 02 -->
+        <article class="macro-card">
+            <div class="macro-img-box">
+                <img src="../img/image0l2.jpg" alt="Craquelado Controlado">
+            </div>
+            <span class="macro-code mono">02 // CRAQUELADO CONTROLADO</span>
+            <p class="macro-desc">Microfisuras tras curado r&aacute;pido</p>
+        </article>
+
+        <!-- Detalle 03 -->
+        <article class="macro-card">
+            <div class="macro-img-box">
+                <img src="../img/imagex9.jpg" alt="Etiqueta Serial">
+            </div>
+            <span class="macro-code mono">03 // ETIQUETA SERIAL</span>
+            <p class="macro-desc">Numeraci&oacute;n manual en cada prenda</p>
+        </article>
+
+        <!-- Detalle 04 -->
+        <article class="macro-card">
+            <div class="macro-img-box">
+                <img src="../img/imagett6.jpg" alt="Tinta Corrosiva">
+            </div>
+            <span class="macro-code mono">04 // TINTA CORROSIVA</span>
+            <p class="macro-desc">Cero tacto con reacci&oacute;n enzim&aacute;tica</p>
+        </article>
+    </div>
+</section>
+
+<!-- 7. ACCESO ANTICIPADO AL PRÓXIMO DROP GRÁFICO -->
+<section class="early-drop-section">
+    <div class="early-drop-inner">
+        <div class="early-drop-left">
+            <div class="early-eyebrow mono">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <span>SISTEMA DE ALERTA DE TIRADAS // ACCESO CERRADO</span>
+            </div>
+
+            <h2 class="early-title">
+                ACCESO<br>
+                ANTICIPADO AL<br>
+                PR&Oacute;XIMO DROP<br>
+                GR&Aacute;FICO
+            </h2>
+
+            <p class="early-desc">
+                Las camisetas con serigraf&iacute;a puff y lavados al &aacute;cido se agotan en minutos en Colombia. Ingresa tu correo electr&oacute;nico para recibir coordenadas de compra 20 minutos antes de la apertura p&uacute;blica en la web.
+            </p>
+        </div>
+
+        <form class="early-form" onsubmit="event.preventDefault(); alert('REGISTRADO AL PRÓXIMO DROP GRÁFICO');">
+            <input type="email" class="early-input mono" placeholder="TU CORREO ELECTR&Oacute;NICO (COLOMBIA)" required>
+            <button type="submit" class="early-btn mono">REGISTRARME AL DROP</button>
+        </form>
+    </div>
+</section>
+
+<!-- 8. FOOTER COMPLETO -->
+<footer class="graficas-footer">
+    <!-- Subscribe to Drop 05 -->
+    <div class="gf-nl-row">
+        <div>
+            <span class="gf-nl-eyebrow mono">[EARLY ACCESS // PROTOCOL]</span>
+            <h3 class="gf-nl-title">SUBSCRIBE TO DROP 05</h3>
+            <p class="gf-nl-text">
+                Receive private cryptographic access keys 15 minutes before global public releases.<br>
+                Guaranteed zero marketing fluff.
+            </p>
+        </div>
+
+        <form class="gf-nl-form" onsubmit="event.preventDefault(); alert('ACCESS KEY ENVIADA');">
+            <input type="email" class="gf-nl-input mono" placeholder="ENTER EMAIL IDENTIFIER" required>
+            <button type="submit" class="gf-nl-btn mono">GET KEY</button>
+        </form>
+    </div>
+
+    <!-- 4 Columnas -->
+    <div class="gf-cols">
+        <div>
+            <h4 class="gf-logo">KULT <span class="mono">STUDIO</span></h4>
+            <p class="gf-about">
+                Operating at the intersection of raw subcultural brutalism, high-density silkscreen manipulation, and heavy architectural cuts. Every collection is numbered, archived, and never reprinted.
+            </p>
+            <div class="gf-badges mono">
+                <span class="gf-badge-neon">CERTIFIED 420GSM</span>
+                <span class="gf-badge-gray">100% ORGANIC</span>
+            </div>
+        </div>
+
+        <div>
+            <h5 class="gf-col-title mono">CATALOGUE</h5>
+            <ul class="gf-links">
+                <li><a href="#">All Garments</a></li>
+                <li><a href="#">New Releases</a></li>
+                <li><a href="#">Graphic Heavy</a></li>
+                <li><a href="#">Boxy &amp; Oversized</a></li>
+                <li><a href="#">Colecci&oacute;n Permanente</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h5 class="gf-col-title mono">CLIENT RELATIONS</h5>
+            <ul class="gf-links">
+                <li><a href="#">Order Tracking</a></li>
+                <li><a href="#">Garment Spec &amp; Sizing</a></li>
+                <li><a href="#">Worldwide Logistics</a></li>
+                <li><a href="#">Customer Care</a></li>
+                <li><a href="#">Terms of Artifact Sale</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h5 class="gf-col-title mono">NETWORK</h5>
+            <ul class="gf-links">
+                <li><a href="#"><span class="mono">INSTAGRAM</span> <span class="gf-ext mono">[EXT]</span></a></li>
+                <li><a href="#"><span class="mono">DISCORD ARCHIVE</span> <span class="gf-ext mono">[EXT]</span></a></li>
+                <li><a href="#"><span class="mono">SPOTIFY TRANSMISSIONS</span> <span class="gf-ext mono">[EXT]</span></a></li>
+                <li><a href="#">Editorial &amp; Manifestos</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Barra inferior -->
+    <div class="gf-bottom mono">
+        <div class="gf-copy">
+            <span class="gf-dot"></span>
+            <span>2024 KULT STUDIO INC.</span>
+            <span>&bull;</span>
+            <span>ALL RIGHTS RESERVED</span>
+            <span>&bull;</span>
+            <span class="gf-neon-txt">TIENDA OFICIAL COLOMBIA</span>
+        </div>
+
+        <div class="gf-sec-group">
+            <div class="gf-sec-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <span>256-BIT ENCRYPTION</span>
+            </div>
+            <div class="gf-sec-box">
+                <span>VISA // MC // STRIPE</span>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="js/graficas.js"></script>
+</body>
+</html>

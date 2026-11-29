@@ -152,50 +152,304 @@
             <div>🛡️ Garantía de Devolución 30 Días</div>
         </div>
 
-    </section>
+        <script src="js/carritoycheckout.js"></script>
 
-    <!-- COLUMNA DERECHA: RESUMEN FIJO DEL PEDIDO -->
-    <aside class="summary-column">
-        <div class="summary-sticky-card">
-            <div class="summary-header">
-                <h3>Resumen del Pedido</h3>
-                <span class="items-count">2 Artículos [Editar]</span>
-            </div>
 
-            <!-- Lista de Productos -->
-            <div class="products-list">
 
-                <!-- Producto 1 -->
-                <div class="product-item">
-                    <div class="product-thumbnail">
-                        <div class="placeholder-art">✦</div>
+
+
+
+
+
+
+
+
+
+
+        <footer class="kult-footer-wrapper">
+            <div class="kult-f-container">
+
+                <!-- BLOQUE SUPERIOR: SUBSCRIBE TO DROP 05 -->
+                <div class="kult-f-newsletter">
+                    <div class="kult-f-nl-left">
+                        <span class="kult-f-eyebrow kult-f-mono">[EARLY ACCESS // PROTOCOL]</span>
+                        <h2 class="kult-f-nl-title">SUBSCRIBE TO DROP 05</h2>
+                        <p class="kult-f-nl-desc">
+                            Receive private cryptographic access keys 15 minutes before global public releases.<br>
+                            Guaranteed zero marketing fluff.
+                        </p>
                     </div>
-                    <div class="product-info">
-                        <div class="product-title-row">
-                            <h4 class="product-name">Neo-Tokyo Acid Wash Tee</h4>
-                            <button class="btn-remove">×</button>
+
+                    <form class="kult-f-nl-form" onsubmit="kultHandleDropKey(event)">
+                        <input type="email" id="kult-drop-email" class="kult-f-nl-input kult-f-mono" placeholder="ENTER EMAIL IDENTIFIER" required>
+                        <button type="submit" class="kult-f-nl-btn kult-f-mono">GET KEY</button>
+                    </form>
+                </div>
+
+                <!-- BLOQUE CENTRAL: 4 COLUMNAS -->
+                <div class="kult-f-main">
+                    <!-- Columna 1: Marca -->
+                    <div>
+                        <h3 class="kult-f-brand">KULT <span class="kult-f-mono">STUDIO</span></h3>
+                        <p class="kult-f-brand-desc">
+                            Operating at the intersection of raw subcultural brutalism, high-density silkscreen manipulation, and heavy architectural cuts. Every collection is numbered, archived, and never reprinted.
+                        </p>
+                        <div class="kult-f-badges kult-f-mono">
+                            <span class="kult-f-badge-neon">TIENDA OFICIAL COLOMBIA</span>
+                            <span class="kult-f-badge-gray">100% ORGANIC</span>
                         </div>
-                        <span class="product-meta">Talla: <strong class="white-text">L</strong> | Color: <strong class="white-text">Grafito</strong></span>
-                        <div class="product-qty-price">
-                            <div class="qty-selector">
-                                <button class="qty-btn">−</button>
-                                <span class="qty-val">1</span>
-                                <button class="qty-btn">+</button>
-                            </div>
-                            <span class="product-price">$249.000 COP</span>
+                    </div>
+
+                    <!-- Columna 2: Catalogue -->
+                    <div>
+                        <h4 class="kult-f-col-title kult-f-mono">CATALOGUE</h4>
+                        <ul class="kult-f-links">
+                            <li><a href="#">All Garments</a></li>
+                            <li><a href="#">New Releases</a></li>
+                            <li><a href="#">Graphic Heavy</a></li>
+                            <li><a href="#">Boxy &amp; Oversized</a></li>
+                            <li><a href="#">Colección Completa</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Columna 3: Client Relations -->
+                    <div>
+                        <h4 class="kult-f-col-title kult-f-mono">CLIENT RELATIONS</h4>
+                        <ul class="kult-f-links">
+                            <li><a href="#">Order Tracking</a></li>
+                            <li><a href="#">Garment Spec &amp; Sizing</a></li>
+                            <li><a href="#">Worldwide Logistics</a></li>
+                            <li><a href="#">Customer Care</a></li>
+                            <li><a href="#">Terms of Artifact Sale</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Columna 4: Network -->
+                    <div>
+                        <h4 class="kult-f-col-title kult-f-mono">NETWORK</h4>
+                        <ul class="kult-f-links">
+                            <li><a href="#"><span class="kult-f-mono">INSTAGRAM</span> <span class="kult-f-ext kult-f-mono">[EXT]</span></a></li>
+                            <li><a href="#"><span class="kult-f-mono">DISCORD ARCHIVE</span> <span class="kult-f-ext kult-f-mono">[EXT]</span></a></li>
+                            <li><a href="#"><span class="kult-f-mono">SPOTIFY TRANSMISSIONS</span> <span class="kult-f-ext kult-f-mono">[EXT]</span></a></li>
+                            <li><a href="#">Editorial &amp; Manifestos</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- BLOQUE INFERIOR: COPYRIGHT & SEGURIDAD -->
+                <div class="kult-f-bottom kult-f-mono">
+                    <div class="kult-f-copy">
+                        <span class="kult-f-dot"></span>
+                        <span>2024 KULT STUDIO INC.</span>
+                        <span>•</span>
+                        <span>ALL RIGHTS RESERVED</span>
+                        <span>•</span>
+                        <span class="kult-f-copy-highlight">TIENDA OFICIAL COLOMBIA</span>
+                    </div>
+
+                    <div class="kult-f-security">
+                        <div class="kult-f-sec-box">
+                            <span class="kult-f-lock">🔒</span>
+                            <span>256-BIT ENCRYPTION</span>
+                        </div>
+                        <div class="kult-f-sec-box">
+                            <span>VISA // MC // STRIPE</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Producto 2 -->
-                <div class="product-item">
-                    <div class="product-thumbnail">
-                        <div class="placeholder-art">▲</div>
-                    </div>
-                    <div class="product-info">
-                        <div class="product-title-row">
-                            <h4 class="product-name">System Crash Oversized Tee</h4>
-                            <button class="btn-remove">×</button>
+            </div>
+        </footer>
+
+
+
+
+
+
+
+
+
+
+
+    </section>
+
+
+
+    <aside class="kult-summary-panel">
+        <!-- ENCABEZADO -->
+        <div class="kult-header">
+            <div class="kult-header-left">
+                <h2 class="kult-header-title">RESUMEN DEL PEDIDO</h2>
+                <span id="kult-count-badge" class="kult-badge-count kult-mono">2 ARTÍCULOS</span>
+            </div>
+            <button type="button" class="kult-btn-edit kult-mono" onclick="kultResetCart()">[EDITAR]</button>
+        </div>
+
+
+
+
+
+        <!-- LISTA DE PRODUCTOS EN HTML DIRECTO -->
+        <div id="kult-items-container">
+            <!-- Producto 1 -->
+            <div class="kult-item-card" id="kult-card-1">
+                <div class="kult-item-img">
+                    <img src="../img/imagec7.jpg" alt="Neo-Tokyo Acid Wash Tee">
+                    <span class="kult-gsm-tag kult-mono">420 GSM</span>
+                </div>
+                <div class="kult-item-info">
+                    <div>
+                        <div class="kult-item-top">
+                            <h3 class="kult-item-name">NEO-TOKYO ACID WASH TEE</h3>
+                            <button type="button" class="kult-btn-remove" onclick="kultRemoveCard(1)">✕</button>
                         </div>
-                        <span class="product-meta">Talla: <strong class="white-text">M</strong> | Color: <strong class="white-text">Negro Obsidiana</strong></span>
-                        <div class="product-qty-price">
+                        <div class="kult-item-meta kult-mono">TALLA: <strong>L</strong> &nbsp;•&nbsp; COLOR: <strong>GRAFITO</strong></div>
+                        <div class="kult-item-drop kult-drop-neon kult-mono">EDICIÓN LIMITADA: 89/150</div>
+                    </div>
+                    <div class="kult-item-bottom">
+                        <div class="kult-qty-box kult-mono">
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(1, -1)">−</button>
+                            <span class="kult-qty-val" id="kult-qty-1">1</span>
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(1, 1)">+</button>
+                        </div>
+                        <span class="kult-item-price">$249.000 COP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="kult-item-card" id="kult-card-2">
+                <div class="kult-item-img">
+                    <img src="../img/image002.jpg" alt="System Crash Oversized Tee">
+                    <span class="kult-gsm-tag kult-mono">380 GSM</span>
+                </div>
+                <div class="kult-item-info">
+                    <div>
+                        <div class="kult-item-top">
+                            <h3 class="kult-item-name">SYSTEM CRASH OVERSIZED TEE</h3>
+                            <button type="button" class="kult-btn-remove" onclick="kultRemoveCard(2)">✕</button>
+                        </div>
+                        <div class="kult-item-meta kult-mono">TALLA: <strong>M</strong> &nbsp;•&nbsp; COLOR: <strong>NEGRO OBSIDIANA</strong></div>
+                        <div class="kult-item-drop kult-drop-gray kult-mono">DROP 04 // OFICIAL</div>
+                    </div>
+                    <div class="kult-item-bottom">
+                        <div class="kult-qty-box kult-mono">
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(2, -1)">−</button>
+                            <span class="kult-qty-val" id="kult-qty-2">1</span>
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(2, 1)">+</button>
+                        </div>
+                        <span class="kult-item-price">$239.000 COP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+        <!-- CUPÓN -->
+        <div class="kult-coupon-section">
+            <label class="kult-coupon-label kult-mono" for="kult-coupon-input">CÓDIGO DE DESCUENTO // CUPÓN PROMOCIONAL</label>
+            <div class="kult-coupon-row">
+                <input type="text" id="kult-coupon-input" class="kult-coupon-input kult-mono" value="STREET10" placeholder="INGRESA TU CÓDIGO">
+                <button type="button" class="kult-coupon-apply kult-mono" onclick="kultApplyCoupon()">APLICAR</button>
+            </div>
+            <div id="kult-coupon-banner" class="kult-coupon-active kult-mono">
+                <span id="kult-coupon-text" class="kult-coupon-active-text">☑ CÓDIGO ACTIVO: STREET10 (-10% EXTRA DROP)</span>
+                <button type="button" class="kult-coupon-remove kult-mono" onclick="kultRemoveCoupon()">QUITAR</button>
+            </div>
+        </div>
+
+        <!-- DESGLOSE -->
+        <div class="kult-breakdown kult-mono">
+            <div class="kult-row">
+                <span class="kult-text-muted">SUBTOTAL PRODUCTOS</span>
+                <span id="kult-subtotal">$488.000 COP</span>
+            </div>
+            <div class="kult-row">
+                <span id="kult-discount-label" class="kult-text-neon">🏷 DESCUENTO 'STREET10' (-10%)</span>
+                <span id="kult-discount-val" class="kult-text-neon">-$48.800 COP</span>
+            </div>
+            <div class="kult-row">
+                <span class="kult-text-muted">ENVÍO ESTÁNDAR NACIONAL</span>
+                <span class="kult-text-neon">GRATIS</span>
+            </div>
+            <div class="kult-row">
+                <span class="kult-text-muted">IMPUESTOS (19% IVA INCLUIDO)</span>
+                <span id="kult-taxes" class="kult-text-muted">$69.800 COP</span>
+            </div>
+        </div>
+
+
+
+
+
+
+
+                <!-- TOTAL FINAL -->
+                <div class="kult-total-box">
+                    <div class="kult-total-left">
+                        <h4>TOTAL FINAL</h4>
+                        <p class="kult-mono">TODAS LAS TASAS Y<br>ENVÍO INCLUIDOS</p>
+                    </div>
+                    <div class="kult-total-right">
+                        <span id="kult-total-main" class="kult-total-amount">$439.200</span>
+                        <span class="kult-total-cop">COP</span>
+                        <span id="kult-installments" class="kult-installments kult-mono">O 3 CUOTAS DE $146.400 COP CON ADDI</span>
+                    </div>
+                </div>
+
+                <!-- BOTÓN PAGAR -->
+                <button type="button" class="kult-btn-checkout" onclick="alert('Procesando pago por ' + document.getElementById('kult-total-main').innerText + ' COP')">
+                    <span id="kult-btn-text">FINALIZAR COMPRA /<br>PAGAR PEDIDO ($439.200 COP)</span>
+                    <strong>→</strong>
+                </button>
+
+                <!-- TÉRMINOS Y CERTIFICADO -->
+                <p class="kult-terms kult-mono">
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="kult-legal-footer">
+            <p class="kult-terms-text">
+                AL CONFIRMAR EL PEDIDO ACEPTAS LOS <a href="#">TÉRMINOS DE VENTA Y COMPRA</a> Y LA RESERVA DE STOCK POR 15 MIN.
+            </p>
+
+            <div class="kult-authenticity-card">
+                <!-- Ícono vectorizado de caja en verde neón -->
+                <svg class="kult-box-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+                    <rect x="3" y="4" width="18" height="4"></rect>
+                    <path d="M5 8v11h14V8"></path>
+                    <line x1="10" y1="12" x2="14" y2="12"></line>
+                </svg>
+
+                <p class="kult-authenticity-text">
+                    PRENDAS CONFECCIONADAS EN TIRADAS CERRADAS DE TALLER ARTESANAL. CADA PAQUETE INCLUYE CERTIFICADO DE AUTENTICIDAD SERIADA NUMERADA A MANO.
+                </p>
+            </div>
+    </div> <!-- Cierre de kult-legal-footer -->
+    </aside> <!-- Cierre de kult-summary-panel -->
+</main> <!-- Cierre de checkout-layout -->
+
+</body>
+</html>
+
+
+
+
+

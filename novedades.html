@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KULT STUDIO // LAB - Novedades</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="css/novedades.css">
+</head>
+<body>
+
+<!-- 1. BARRA SUPERIOR DE SISTEMA -->
+<div class="kult-sys-bar mono">
+    <div class="kult-sys-status">
+        <span class="kult-sys-dot"></span>
+        <span>SYSTEM // ONLINE</span>
+    </div>
+    <div class="kult-sys-promo">
+        DROP 04 / LANZAMIENTO EXCLUSIVO &nbsp;&bull;&nbsp; ENV&Iacute;OS A TODO EL PA&Iacute;S &nbsp;&bull;&nbsp;
+        UNIDADES LIMITADAS
+    </div>
+    <div class="kult-sys-loc">
+        LOC: BOG / MDE // COLOMBIA &nbsp;<strong class="neon-text">V.4.02</strong>
+    </div>
+</div>
+
+<!-- 2. BARRA DE NAVEGACIÓN PRINCIPAL -->
+<header class="kult-navbar">
+    <div class="kult-nav-left">
+        <a href="index.html" class="kult-brand">
+            <div class="kult-brand-box mono">KULT</div>
+            <div class="kult-brand-info">
+                <span class="kult-brand-title">KULT</span>
+                <span class="kult-brand-sub mono">STUDIO // LAB</span>
+            </div>
+        </a>
+
+        <ul class="kult-nav-menu mono">
+            <li><a href="coleccion.html">COLECCI&Oacute;N</a></li>
+            <li><a href="novedades.html" class="active">NOVEDADES</a></li>
+            <li><a href="graficas.html">GR&Aacute;FICAS</a></li>
+            <li><a href="#">OVERSIZED</a></li>
+            <li><a href="#">TIENDA</a></li>
+            <li><a href="editorial.html">EDITORIAL</a></li>
+        </ul>
+    </div>
+
+    <div class="kult-nav-right">
+        <div class="kult-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="kult-search-input" class="mono" placeholder="BUSCAR EN LA TIENDA...">
+            <span class="kult-search-kbd mono">&#8984;K</span>
+        </div>
+
+        <div class="kult-curr-toggle mono">
+            <button type="button" class="curr-opt active" data-curr="COP">COP</button>
+            <button type="button" class="curr-opt" data-curr="USD">USD</button>
+        </div>
+
+        <button type="button" class="kult-wish-btn" title="Favoritos">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="kult-wish-badge mono">0</span>
+        </button>
+
+        <button type="button" class="kult-cart-btn mono" onclick="window.location.href='CarritoyCheckout.html'">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span>CART</span>
+            <span class="kult-cart-count">02</span>
+        </button>
+    </div>
+</header>
+
+<!-- 3. SUB-BARRA DE ESTADO & RUTA -->
+<div class="novedades-subbar mono">
+    <div class="subbar-path">
+        <a href="index.html">INICIO</a> // <span class="white-txt">NOVEDADES</span> // LANZAMIENTOS RECIENTES &amp;
+        DROPS ACTIVOS
+    </div>
+    <div class="subbar-live">
+        <span class="neon-txt">&bull; ACTUALIZACI&Oacute;N EN TIEMPO REAL</span>
+        <span class="sep">|</span>
+        <span>ALMAC&Eacute;N MEDELL&Iacute;N // CALI // BOGOT&Aacute;</span>
+    </div>
+</div>
+
+<!-- 4. HERO NOVEDADES -->
+<main class="novedades-hero">
+    <div class="drop-eyebrow mono">
+        <span class="bolt">&#9889;</span> DROP 04 EXTENDIDO // EDICI&Oacute;N LIMITADA 120 UNIDADES
+    </div>
+
+    <h1 class="hero-top-word">NOVEDADES</h1>
+
+    <div class="hero-cycle-tag mono">[NUEVO CICLO]</div>
+
+    <h2 class="hero-main-word">
+        RECI&Eacute;N<br>
+        LLEGADOS
+    </h2>
+
+    <div class="hero-bottom-grid">
+        <p class="hero-description">
+            Lanzamientos semanales, reediciones limitadas y c&aacute;psulas colaborativas confeccionadas en algod&oacute;n
+            pesado de alto gramaje (300 a 450 GSM). Siluetas oversized con corte arquitect&oacute;nico. Env&iacute;os
+            inmediatos con entrega express a toda Colombia.
+        </p>
+
+        <div class="hero-stats-boxes">
+            <div class="stat-box">
+                <span class="stat-label mono">STOCK ACTIVO</span>
+                <div class="stat-value-big">
+                    <span id="stock-count-num">14</span><br>
+                    PIEZAS
+                </div>
+                <span class="stat-foot mono">DROP V.4.02</span>
+            </div>
+
+            <div class="stat-box">
+                <span class="stat-label mono">DESPACHO NACIONAL</span>
+                <div class="stat-value-big">
+                    24H /<br>
+                    48H
+                </div>
+                <span class="stat-foot mono">COBERTURA TOTAL</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. BARRA DE FILTROS Y TALLAS -->
+    <section class="novedades-controls mono">
+        <div class="controls-left">
+            <div class="filter-pills">
+                <button type="button" class="nv-pill active" data-filter="todos">Todos los lanzamientos (14)</button>
+                <button type="button" class="nv-pill" data-filter="drop-04">Drop 04 Reciente</button>
+                <button type="button" class="nv-pill" data-filter="capsula-acida">C&aacute;psula &Aacute;cida</button>
+                <button type="button" class="nv-pill" data-filter="nuevos-colores">Nuevos Colores</button>
+                <button type="button" class="nv-pill" data-filter="reingreso">Reingreso de Stock</button>
+            </div>
+
+            <div class="shipping-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="1" y="3" width="15" height="13"></rect>
+                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+                <span>Despacho garantizado en 24h a Bogot&aacute;, Medell&iacute;n, Cali, Barranquilla, Bucaramanga y todo el pa&iacute;s.</span>
+            </div>
+        </div>
+
+        <div class="controls-right">
+            <div class="size-filter-row">
+                <span class="ctrl-label">FILTRO POR TALLA:</span>
+                <div class="size-boxes">
+                    <button type="button" class="size-btn" data-size="S">S</button>
+                    <button type="button" class="size-btn active" data-size="M">M</button>
+                    <button type="button" class="size-btn" data-size="L">L</button>
+                    <button type="button" class="size-btn" data-size="XL">XL</button>
+                    <button type="button" class="size-btn" data-size="XXL">XXL</button>
+                </div>
+            </div>
+
+            <div class="sort-row">
+                <label for="novedades-sort" class="ctrl-label">ORDENAR:</label>
+                <select id="novedades-sort" class="mono">
+                    <option value="recientes">M&Aacute;S RECIENTES (DROP 04)</option>
+                    <option value="menor-precio">PRECIO: MENOR A MAYOR</option>
+                    <option value="mayor-precio">PRECIO: MAYOR A MENOR</option>
+                </select>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="js/novedades.js"></script>
+</body>
+</html>
+
+
+<!-- 6. GRID DE PRODUCTOS (NOVEDADES) -->
+<section class="novedades-grid">
+
+    <!-- Tarjeta 1 -->
+    <article class="novedad-card" data-sku="KULT-0401" data-categoria="capsula-acida" data-tallas="S,M,L,XL"
+             data-precio="329000" data-orden="1">
+        <div class="nv-card-media">
+            <div class="nv-card-top mono">
+                <span class="nv-sku">#KULT-0401 // 450 GSM</span>
+                <span class="nv-badge-neon">RECI&Eacute;N LLEGADO</span>
+            </div>
+            <img src="../img/imagexx8.jpg" alt="Cybernetic Acid Wash Hoodie">
+            <span class="nv-bottom-tag mono">100% ALGOD&Oacute;N PERCHADO</span>
+        </div>
+        <div class="nv-card-body">
+            <div class="nv-title-row">
+                <h3 class="nv-title">CYBERNETIC ACID WASH HOODIE</h3>
+                <button type="button" class="nv-wish-icon" title="Agregar a favoritos">&#9825;</button>
+            </div>
+            <p class="nv-desc">
+                Buzo con capucha 450 GSM de algod&oacute;n perchado pesado. Lavado &aacute;cido artesanal de tono
+                profundo con costuras reforzadas a doble aguja.
+            </p>
+            <div class="nv-sizes-row mono">
+                <span>TALLAS DISPONIBLES:</span>
+                <span class="nv-sizes-list">S &bull; M &bull; L &bull; XL</span>
+            </div>
+            <div class="nv-card-footer">
+                <div class="nv-price-wrap">
+                    <span class="nv-price-val">$329.000</span>
+                    <span class="nv-price-curr mono">COP</span>
+                </div>
+                <button type="button" class="nv-buy-btn mono" onclick="window.location.href='fichadeproductos.html'">
+                    &#128722; COMPRAR AHORA
+                </button>
+            </div>
+        </div>
+    </article>
+
+    <!-- Tarjeta 2 -->
+    <article class="novedad-card" data-sku="KULT-0402" data-categoria="nuevos-colores" data-tallas="S,M,L,XL,XXL"
+             data-precio="249000" data-orden="2">
+        <div class="nv-card-media">
+            <div class="nv-card-top mono">
+                <span class="nv-sku">#KULT-0402 // 320 GSM</span>
+                <span class="nv-badge-neon">NUEVO COLOR</span>
+            </div>
+            <img src="../img/imagezz02.jpg" alt="Metropolis Architectural Oversized Tee">
+            <span class="nv-bottom-tag mono">VERDE MILITAR LAVADO</span>
+        </div>
+        <div class="nv-card-body">
+            <div class="nv-title-row">
+                <h3 class="nv-title">METROPOLIS ARCHITECTURAL OVERSIZED TEE</h3>
+                <button type="button" class="nv-wish-icon" title="Agregar a favoritos">&#9825;</button>
+            </div>
+            <p class="nv-desc">
+                Camiseta de 320 GSM con cuello grueso de 3 cm y hombro ca&iacute;do acentuado. Estampado serigr&aacute;fico
+                en alta densidad en espalda y pecho.
+            </p>
+            <div class="nv-sizes-row mono">
+                <span>TALLAS DISPONIBLES:</span>
+                <span class="nv-sizes-list">S &bull; M &bull; L &bull; XL &bull; XXL</span>
+            </div>
+            <div class="nv-card-footer">
+                <div class="nv-price-wrap">
+                    <span class="nv-price-val">$249.000</span>
+                    <span class="nv-price-curr mono">COP</span>
+                </div>
+                <button type="button" class="nv-buy-btn mono" onclick="window.location.href='fichadeproductos.html'">
+                    &#128722; COMPRAR AHORA
+                </button>
+            </div>
+        </div>
+    </article>
+
+    <!-- Tarjeta 3 -->
+    <article class="novedad-card" data-sku="KULT-0403" data-categoria="drop-04" data-tallas="28,30,32,34"
+             data-precio="429000" data-orden="3">
+        <div class="nv-card-media">
+            <div class="nv-card-top mono">
+                <span class="nv-sku">#KULT-0403 // RIPSTOP HEAVY</span>
+                <span class="nv-badge-neon">DROP LIMITADO</span>
+            </div>
+            <img src="../img/imagert45.jpg" alt="Tactical Cargo V.2 - All Black">
+            <span class="nv-bottom-tag mono">REPELENTE AL AGUA</span>
+        </div>
+        <div class="nv-card-body">
+            <div class="nv-title-row">
+                <h3 class="nv-title">TACTICAL CARGO V.2 - ALL BLACK</h3>
+                <button type="button" class="nv-wish-icon" title="Agregar a favoritos">&#9825;</button>
+            </div>
+            <p class="nv-desc">
+                Pantal&oacute;n ripstop impermeable de tiro holgado con 6 bolsillos utilitarios de fuelle, reata
+                ajustable con hebilla magn&eacute;tica y ruedo adaptable.
+            </p>
+            <div class="nv-sizes-row mono">
+                <span>TALLAS DISPONIBLES:</span>
+                <span class="nv-sizes-list">28 &bull; 30 &bull; 32 &bull; 34</span>
+            </div>
+            <div class="nv-card-footer">
+                <div class="nv-price-wrap">
+                    <span class="nv-price-val">$429.000</span>
+                    <span class="nv-price-curr mono">COP</span>
+                </div>
+                <button type="button" class="nv-buy-btn mono" onclick="window.location.href='fichadeproductos.html'">
+                    &#128722; COMPRAR AHORA
+                </button>
+            </div>
+        </div>
+    </article>
+
+    <!-- Tarjeta 4 -->
+    <article class="novedad-card" data-sku="KULT-0404" data-categoria="drop-04" data-tallas="M,L,XL"
+             data-precio="269000" data-orden="4">
+        <div class="nv-card-media">
+            <div class="nv-card-top mono">
+                <span class="nv-sku">#KULT-0404 // 340 GSM</span>
+                <span class="nv-badge-neon">RECI&Eacute;N LLEGADO</span>
+            </div>
+            <img src="../img/imagefs.jpg" alt="System Crash Longsleeve Tee">
+            <span class="nv-bottom-tag mono">DOBLE MANGA ESTAMPADA</span>
+        </div>
+        <div class="nv-card-body">
+            <div class="nv-title-row">
+                <h3 class="nv-title">SYSTEM CRASH LONGSLEEVE TEE</h3>
+                <button type="button" class="nv-wish-icon" title="Agregar a favoritos">&#9825;</button>
+            </div>
+            <p class="nv-desc">
+                Camiseta manga larga serigrafiada en ambas mangas con tinta inflable texturizada (puff print). Cuello
+                cerrado y pu&ntilde;os acanalados 2x1.
+            </p>
+            <div class="nv-sizes-row mono">
+                <span>TALLAS DISPONIBLES:</span>
+                <span class="nv-sizes-list">M &bull; L &bull; XL</span>
+            </div>
+            <div class="nv-card-footer">
+                <div class="nv-price-wrap">
+                    <span class="nv-price-val">$269.000</span>
+                    <span class="nv-price-curr mono">COP</span>
+                </div>
+                <button type="button" class="nv-buy-btn mono" onclick="window.location.href='fichadeproductos.html'">
+                    &#128722; COMPRAR AHORA
+                </button>
+            </div>
+        </div>
+    </article>
+
+    <!-- Tarjeta 5 -->
+    <article class="novedad-card" data-sku="KULT-0405" data-categoria="drop-04" data-tallas="S,M,L,XL,XXL"
+             data-precio="139000" data-orden="5">
+        <div class="nv-card-media">
+            <div class="nv-card-top mono">
+                <span class="nv-sku">#KULT-0405 // TEJIDO GRUESO</span>
+                <span class="nv-badge-neon">ACCESORIO NUEVO</span>
+            </div>
+            <img src="../img/imagep89.jpg" alt="Kult Knit Beanie Neon / Grafito">
+            <span class="nv-bottom-tag mono">EDICI&Oacute;N 80 PZAS</span>
+        </div>
+        <div class="nv-card-body">
+            <div class="nv-title-row">
+                <h3 class="nv-title">KULT KNIT BEANIE NE&Oacute;N / GRAFITO</h3>
+                <button type="button" class="nv-wish-icon" title="Agregar a favoritos">&#9825;</button>
+            </div>
+            <p class="nv-desc">
+                Gorro tejido en lana acr&iacute;lica termorreguladora de calibre pesado. Parche frontal vulcanizado con
+                coordenadas del laboratorio KULT Bogot&aacute;.
+            </p>
+            <div class="nv-sizes-row mono">
+                <span>TALLAS DISPONIBLES:</span>
+                <span class="nv-sizes-list highlight">TALLA &Uacute;NICA AJUSTABLE</span>
+            </div>
+            <div class="nv-card-footer">
+                <div class="nv-price-wrap">
+                    <span class="nv-price-val">$139.000</span>
+                    <span class="nv-price-curr mono">COP</span>
+                </div>
+                <button type="button" class="nv-buy-btn mono" onclick="window.location.href='fichadeproductos.html'">
+                </button>
+            </div>
+        </div>
+    </article>
+
+    <!-- Tarjeta 6 -->
+    <article class="novedad-card" data-sku="KULT-0406" data-categoria="reingreso" data-tallas="S,M,L,XL"
+             data-precio="229000" data-orden="6">
+        <div class="nv-card-media">
+            <div class="nv-card-top mono">
+                <span class="nv-sku">#KULT-0406 // 300 GSM NATURAL</span>
+                <span class="nv-badge-neon">NUEVA SILUETA</span>
+            </div>
+            <img src="../img/imagenb.jpg" alt="Raw Heavy Box Tee Cruda">
+            <span class="nv-bottom-tag nv-tag-neon mono">SIN TE&Ntilde;IDO QU&Iacute;MICO</span>
+        </div>
+        <div class="nv-card-body">
+            <div>
+                <div class="nv-title-row">
+                    <h3 class="nv-title">RAW HEAVY BOX TEE CRUDA</h3>
+                    <button type="button" class="nv-wish-icon" title="Agregar a favoritos">&#9825;</button>
+                </div>
+                <p class="nv-desc">
+                    Algod&oacute;n org&aacute;nico 300 GSM en su estado crudo sin procesos de blanqueamiento. Silueta
+                    Boxy cuadrada de hombro ca&iacute;do y ca&iacute;da r&iacute;gida.
+                </p>
+            </div>
+            <div>
+                <div class="nv-sizes-row mono">
+                    <span>TALLAS DISPONIBLES:</span>
+                    <span class="nv-sizes-list">S <span class="neon-dot">&bull;</span> M <span
+                            class="neon-dot">&bull;</span> L <span class="neon-dot">&bull;</span> XL</span>
+                </div>
+                <div class="nv-card-footer">
+                    <div class="nv-price-wrap">
+                        <span class="nv-price-val">$229.000</span>
+                        <span class="nv-price-curr mono">COP</span>
+                    </div>
+                    <button type="button" class="nv-buy-btn mono"
+                            onclick="window.location.href='fichadeproductos.html'">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="2.2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span>COMPRAR AHORA</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+
+
+
+
+
+
+
+
+
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Novedades // DROP 05</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com/css2?family=Inter:wght@400;500&family=Space+Mono:wght@400;700&display=swap"
+              rel="stylesheet">
+        <!-- Enlazado a tu archivo novedades.css -->
+        <link rel="stylesheet" href="novedades.css">
+    </head>
+    <body>
+
+    <section class="drop-banner">
+        <!-- Columna Izquierda: Tablero y Contador -->
+        <div class="drop-info">
+            <span class="tag-status">[TRANSMISIÓN // PRÓXIMO PROTOCOLO]</span>
+
+            <h1 class="main-title">DROP 05 // CYBER-DISTORTION</h1>
+
+            <p class="description">
+                Cápsula experimental de 9 referencias numeradas a mano. Incluye nuevos chalecos modulares tácticos,
+                bombers reversibles con forro térmico y denims tratados con pigmento cerámico.
+            </p>
+
+            <div class="countdown-wrapper">
+                <span class="countdown-label">TIEMPO RESTANTE PARA LIBERACIÓN DE ENLACE:</span>
+
+                <div class="timer-grid">
+                    <div class="time-box">
+                        <span class="number" id="days">04</span>
+                        <span class="unit">DÍAS</span>
+                    </div>
+                    <div class="time-box">
+                        <span class="number" id="hours">18</span>
+                        <span class="unit">HORAS</span>
+                    </div>
+                    <div class="time-box">
+                        <span class="number" id="minutes">22</span>
+                        <span class="unit">MIN</span>
+                    </div>
+                    <div class="time-box highlight">
+                        <span class="number" id="seconds">44</span>
+                        <span class="unit">SEG</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-row">
+                <button class="btn-reminder" id="btnReminder">
+                    <span class="bell-icon">🔔</span> ACTIVAR RECORDATORIO VÍA WHATSAPP / SMS
+                </button>
+                <span class="slots-text">Cupos de acceso prioritario: <strong id="slotsCount">184</strong> / 300</span>
+            </div>
+        </div>
+
+        <!-- Columna Derecha: Plano Técnico -->
+        <div class="drop-visual">
+            <div class="top-nav-tag">NOVEDADES & NUEVOS LANZAMIENTOS</div>
+
+            <div class="blueprint-card">
+                <div class="blueprint-header">
+                    <span>SPEC: M-01 TACTICAL SHELL</span>
+                </div>
+
+                <div class="image-placeholder">
+                    <!-- Ruta apuntando a tu carpeta img/ -->
+                    <img src="../img/imagepop.jpg" alt="M-01 Tactical Shell Blueprint"
+                         onerror="this.style.display='none'; document.getElementById('fallback-box').style.display='flex';">
+                    <div id="fallback-box" class="fallback-diagram" style="display: none;">
+                        <p>[ GUARDA LA IMAGEN EN LA CARPETA img/ ]</p>
+                    </div>
+                </div>
+
+                <div class="blueprint-footer">
+                    <span class="proto-tag">PROTOTIPO // LAB-05</span>
+                </div>
+            </div>
+
+            <div class="specs-table">
+                <div class="spec-row">
+                    <span class="spec-key">GRAMAJE:</span>
+                    <span class="spec-val">320 GSM TÉCNICO</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-key">DISPONIBILIDAD:</span>
+                    <span class="spec-val">SÓLO COLOMBIA (COP)</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-key">FECHA OFICIAL:</span>
+                    <span class="spec-val">VIERNES 8:00 PM COT</span>
+                    <!-- Aquí termina el banner del Drop 05 -->
+                </div> <!-- cierre de spec-row -->
+            </div> <!-- cierre de specs-table -->
+        </div> <!-- cierre de drop-visual -->
+    </section> <!-- cierre de drop-banner -->
+
+<script src="js/novedades.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- SECCIÓN DE GARANTÍAS Y BENEFICIOS -->
+    <section class="guarantees-section" id="guaranteesSection">
+        <div class="guarantees-grid">
+            <!-- Tarjeta 1 -->
+            <article class="guarantee-card" data-info="envios">
+                <div class="card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="1" y="3" width="15" height="13"></rect>
+                        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                        <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                        <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                    </svg>
+                </div>
+                <h3 class="card-title">ENVÍOS EXPRESS COLOMBIA</h3>
+                <p class="card-desc">
+                    Entregas de 24 a 48 horas en Bogotá, Medellín y Cali. Rastreo en vivo de tu guía con Coordinadora y Envía.
+                </p>
+                <span class="card-tag">ENVÍO GRATIS > $299.000 COP</span>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="guarantee-card" data-info="cambios">
+                <div class="card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 2v6h-6"></path>
+                        <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path>
+                        <path d="M3 22v-6h6"></path>
+                        <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path>
+                        <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                </div>
+                <h3 class="card-title">CAMBIOS FÁCILES 30 DÍAS</h3>
+                <p class="card-desc">
+                    ¿No te quedó la talla? Gestionamos la recolección en tu domicilio sin complicaciones y cambio inmediato.
+                </p>
+                <span class="card-tag">POLÍTICA ZERO-HASSLE</span>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="guarantee-card" data-info="pagos">
+                <div class="card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                        <circle cx="12" cy="12" r="2"></circle>
+                        <path d="M6 12h.01M18 12h.01"></path>
+                    </svg>
+                </div>
+                <h3 class="card-title">MÉTODOS NACIONALES</h3>
+                <p class="card-desc">
+                    Paga de forma 100% segura con PSE, Nequi, Daviplata, Tarjetas y cuotas sin interés mediante ADDI.
+                </p>
+                <span class="card-tag">PSE • NEQUI • ADDI • DAVIPLATA</span>
+            </article>
+
+            <!-- Tarjeta 4 -->
+            <article class="guarantee-card" data-info="gramaje">
+                <div class="card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2l2.4 2.4 3.4-.4.4 3.4L20.6 10l-1.4 3.1 1.4 3.1-2.4 2.6-.4 3.4-3.4-.4L12 24l-2.4-2.4-3.4.4-.4-3.4L3.4 16.2l1.4-3.1-1.4-3.1 2.4-2.6.4-3.4 3.4.4L12 2z"></path>
+                        <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                </div>
+                <h3 class="card-title">GRAMAJE CERTIFICADO</h3>
+                <p class="card-desc">
+                    Prendas confeccionadas con hilatura nacional peinada de alto peso (300 a 450 GSM). Cero encogimiento prelavado.
+                </p>
+                <span class="card-tag">HECHO EN COLOMBIA // LAB</span>
+            </article>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- SECCIÓN ACCESO VIP // TRANSMISIÓN PRIORITARIA -->
+    <section class="vip-access-section">
+        <div class="vip-container">
+            <div class="vip-glow"></div>
+
+            <span class="vip-tag">
+            <span class="vip-square"></span> ACCESO VIP // TRANSMISIÓN PRIORITARIA
+        </span>
+
+            <h2 class="vip-title">NUNCA TE QUEDES SIN TU TALLA EN UN DROP</h2>
+
+            <p class="vip-desc">
+                El 80% de nuestros lanzamientos se agota en menos de 40 minutos. Ingresa tu número de WhatsApp o correo electrónico para recibir el enlace con contraseña 15 minutos antes del lanzamiento público general en Colombia.
+            </p>
+
+            <form class="vip-form" id="vipForm" novalidate>
+                <div class="vip-input-group">
+                    <span class="country-prefix">+57</span>
+                    <input
+                            type="tel"
+                            id="vipPhoneInput"
+                            placeholder="NÚMERO CELULAR (WHATSAPP)"
+                            maxlength="10"
+                            required
+                    >
+                </div>
+                <button type="submit" class="btn-vip" id="btnVipSubmit">
+                    UNIRME A LA LISTA VIP
+                </button>
+            </form>
+
+            <p class="vip-feedback" id="vipFeedback"></p>
+
+            <p class="vip-disclaimer">
+                Sin spam. Solo coordenadas de lanzamientos y accesos a ventas secretas de archivo.
+            </p>
+        </div>
+    </section> <!-- agrega el cierre de la sección anterior aquí -->
+    </p>
+    </div>
+</section> <!-- cierre de la sección VIP -->
+</section> <!-- AGREGA ESTA LÍNEA AQUÍ PARA CERRAR novedades-grid -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- FOOTER OFICIAL // KULT STUDIO -->
+    <footer class="kult-footer">
+        <!-- Nivel 1: Suscripción Early Access -->
+        <div class="footer-top">
+            <div class="footer-top-inner">
+                <div class="early-access-info">
+                    <span class="footer-tag">[EARLY ACCESS // PROTOCOL]</span>
+                    <h2 class="footer-title">SUSCRÍBETE AL PRÓXIMO DROP</h2>
+                    <p class="footer-subtitle">
+                        Recibe acceso prioritario 15 minutos antes de cada lanzamiento oficial. Sin correos innecesarios.
+                    </p>
+                </div>
+
+                <div class="early-access-form-box">
+                    <form class="footer-form" id="footerEmailForm" novalidate>
+                        <input
+                                type="email"
+                                id="footerEmailInput"
+                                placeholder="INGRESA TU CORREO"
+                                required
+                        >
+                        <button type="submit" class="btn-footer-access" id="btnFooterAccess">
+                            OBTENER ACCESO
+                        </button>
+                    </form>
+                    <p class="footer-feedback" id="footerEmailFeedback"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nivel 2: Marca y Columnas de Navegación -->
+        <div class="footer-middle">
+            <div class="footer-middle-inner">
+                <!-- Columna Marca -->
+                <div class="footer-brand-col">
+                    <div class="brand-logo">
+                        <strong>KULT</strong> <span>STUDIO</span>
+                    </div>
+                    <p class="brand-manifesto">
+                        Operating at the intersection of raw subcultural brutalism, high-density silkscreen manipulation, and heavy architectural cuts. Every collection is numbered, archived, and never reprinted.
+                    </p>
+                    <div class="brand-badges">
+                        <span class="tech-badge">CERTIFIED 420GSM</span>
+                        <span class="tech-badge">100% ORGANIC</span>
+                    </div>
+                </div>
+
+                <!-- Columna Catalogue -->
+                <div class="footer-links-col">
+                    <h4>CATALOGUE</h4>
+                    <ul>
+                        <li><a href="coleccion.html">All Garments</a></li>
+                        <li><a href="novedades.html">New Releases</a></li>
+                        <li><a href="graficas.html">Graphic Heavy</a></li>
+                        <li><a href="coleccion.html">Boxy &amp; Oversized</a></li>
+                        <li><a href="coleccion.html">Colección Completa</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna Client Relations -->
+                <div class="footer-links-col">
+                    <h4>CLIENT RELATIONS</h4>
+                    <ul>
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="fichadeproductos.html">Garment Spec &amp; Sizing</a></li>
+                        <li><a href="#">Worldwide Logistics</a></li>
+                        <li><a href="#">Customer Care</a></li>
+                        <li><a href="#">Terms of Artifact Sale</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna Network -->
+                <div class="footer-links-col">
+                    <h4>NETWORK</h4>
+                    <ul class="network-list">
+                        <li><a href="#" target="_blank"><span>INSTAGRAM</span> <span class="ext-tag">[EXT]</span></a></li>
+                        <li><a href="#" target="_blank"><span>DISCORD ARCHIVE</span> <span class="ext-tag">[EXT]</span></a></li>
+                        <li><a href="#" target="_blank"><span>SPOTIFY TRANSMISSIONS</span> <span class="ext-tag">[EXT]</span></a></li>
+                        <li><a href="editorial.html"><span>Editorial &amp; Manifestos</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nivel 3: Copyright y Sellos de Seguridad -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <div class="copyright-text">
+                    © 2024 KULT STUDIO INC. • ALL RIGHTS RESERVED • <span class="colombia-tag">TIENDA OFICIAL COLOMBIA</span>
+                </div>
+                <div class="security-badges">
+                    <span class="sec-badge">🔒 256-BIT ENCRYPTION</span>
+                    <span class="sec-badge">VISA // MC // STRIPE</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/novedades.js"></script>
+    </body>
+    </html>

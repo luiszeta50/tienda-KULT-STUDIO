@@ -1,0 +1,1511 @@
+/* =========================================================
+   BARRA DE SISTEMA Y NAVBAR - KULT STUDIO // LAB
+   ========================================================= */
+
+.kult-sys-bar {
+    background-color: #090909;
+    border-bottom: 1px solid #242424;
+    padding: 8px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 10.5px;
+    color: #8c8c8c;
+    letter-spacing: 0.5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.kult-sys-bar * {
+    box-sizing: border-box;
+}
+
+.kult-sys-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b5b5b5;
+}
+
+.kult-sys-dot {
+    width: 7px;
+    height: 7px;
+    background-color: #c3ff00;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.kult-sys-promo {
+    color: #a0a0a0;
+    text-align: center;
+}
+
+.kult-sys-loc {
+    color: #999999;
+}
+
+.kult-sys-loc strong {
+    color: #f5f5f5;
+    font-weight: 700;
+}
+
+/* Barra de Navegación Principal */
+.kult-navbar {
+    background-color: #0d0d0d;
+    border-bottom: 1px solid #242424;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.kult-navbar * {
+    box-sizing: border-box;
+}
+
+.kult-nav-left {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+/* Logo KULT */
+.kult-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #f5f5f5;
+}
+
+.kult-brand-box {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #383838;
+    background-color: #141414;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 10px;
+    font-weight: 800;
+    color: #c3ff00;
+    letter-spacing: -0.5px;
+}
+
+.kult-brand-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.kult-brand-title {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    color: #ffffff;
+}
+
+.kult-brand-sub {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 9.5px;
+    color: #8c8c8c;
+    letter-spacing: 0.6px;
+}
+
+/* Enlaces del menú */
+.kult-nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+.kult-nav-menu a {
+    text-decoration: none;
+    color: #cfcfcf;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    transition: color 0.2s;
+}
+
+.kult-nav-menu a:hover,
+.kult-nav-menu a.active {
+    color: #c3ff00;
+}
+
+/* Controles de la derecha */
+.kult-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.kult-search-wrap {
+    display: flex;
+    align-items: center;
+    background-color: #171717;
+    border: 1px solid #2b2b2b;
+    padding: 7px 10px;
+    width: 240px;
+}
+
+.kult-search-wrap svg {
+    width: 14px;
+    height: 14px;
+    color: #777777;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.kult-search-wrap input {
+    background: transparent;
+    border: none;
+    color: #f5f5f5;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11px;
+    width: 100%;
+    outline: none;
+}
+
+.kult-search-wrap input::placeholder {
+    color: #666666;
+}
+
+.kult-search-kbd {
+    background-color: #242424;
+    color: #888888;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 10px;
+    padding: 2px 5px;
+    border: 1px solid #333333;
+}
+
+.kult-curr-btn {
+    background-color: #c3ff00;
+    color: #000000;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 7px 11px;
+    border: none;
+    cursor: pointer;
+}
+
+.kult-wish-btn {
+    position: relative;
+    background: transparent;
+    border: none;
+    color: #cccccc;
+    cursor: pointer;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+}
+
+.kult-wish-btn svg {
+    width: 19px;
+    height: 19px;
+}
+
+.kult-wish-badge {
+    position: absolute;
+    top: 0;
+    right: -2px;
+    background-color: #1f1f1f;
+    border: 1px solid #383838;
+    color: #ffffff;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 9px;
+    padding: 1px 4px;
+}
+
+.kult-cart-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #141414;
+    border: 1px solid #383838;
+    color: #f5f5f5;
+    padding: 7px 12px;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.kult-cart-btn:hover {
+    border-color: #c3ff00;
+}
+
+.kult-cart-btn svg {
+    width: 15px;
+    height: 15px;
+    color: #cccccc;
+}
+
+.kult-cart-count {
+    background-color: #c3ff00;
+    color: #000000;
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 1px 6px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .kult-nav-menu,
+    .kult-sys-promo {
+        display: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   ESTILOS EXCLUSIVOS DE COLECCIÓN - KULT STUDIO // LAB
+   ========================================================= */
+
+.kult-catalog-hero {
+    display: block;
+    width: 100%;
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    padding: 40px 32px 24px 32px;
+    border-top: 1px solid #242424;
+    border-bottom: 1px solid #242424;
+    box-sizing: border-box;
+    margin: 0;
+    clear: both;
+}
+
+.kult-catalog-hero * {
+    box-sizing: border-box;
+}
+
+.kult-c-mono {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* Fila superior: Título a la izquierda y controles a la derecha */
+.kult-catalog-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.kult-catalog-title-group {
+    text-align: left;
+    margin: 0;
+}
+
+/* Etiqueta verde neón superior */
+.kult-catalog-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #c3ff00;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin-bottom: 12px;
+}
+
+.kult-catalog-eyebrow .muted {
+    color: #8c8c8c;
+}
+
+.kult-status-square {
+    width: 7px;
+    height: 7px;
+    background-color: #c3ff00;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* Título principal en dos líneas */
+.kult-catalog-title {
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.3px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Controles de la derecha */
+.kult-catalog-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.kult-active-box {
+    background-color: #141414;
+    border: 1px solid #242424;
+    padding: 9px 14px;
+    font-size: 11px;
+    color: #8c8c8c;
+    letter-spacing: 0.4px;
+}
+
+.kult-active-box span {
+    color: #c3ff00;
+    font-weight: 700;
+}
+
+.kult-sort-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #141414;
+    border: 1px solid #242424;
+    padding: 9px 14px;
+    font-size: 11px;
+    color: #8c8c8c;
+    min-width: 265px;
+    gap: 12px;
+}
+
+.kult-sort-select {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    outline: none;
+}
+
+.kult-sort-select option {
+    background-color: #141414;
+    color: #ffffff;
+}
+
+/* Barra inferior de especificaciones técnicas */
+.kult-catalog-specs {
+    border-top: 1px solid #1c1c1c;
+    padding-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 11px;
+    color: #8c8c8c;
+    letter-spacing: 0.4px;
+    width: 100%;
+}
+
+.kult-specs-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.kult-spec-highlight {
+    color: #c3ff00;
+    font-weight: 700;
+}
+
+.kult-specs-right strong {
+    color: #ffffff;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 900px) {
+    .kult-catalog-controls {
+        align-items: flex-start;
+    }
+
+    .kult-catalog-title {
+        font-size: 28px;
+    }
+}
+
+
+
+
+
+
+/* =========================================================
+   CATÁLOGO PRINCIPAL: FILTROS + GRID DE PRODUCTOS
+   ========================================================= */
+
+.kult-shop-layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 32px;
+    padding: 32px;
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.kult-shop-layout * {
+    box-sizing: border-box;
+}
+
+.kult-s-mono {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* --- COLUMNA IZQUIERDA: FILTROS --- */
+.kult-filters-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    border-right: 1px solid #1e1e1e;
+    padding-right: 24px;
+}
+
+.kult-filters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #1e1e1e;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.kult-filters-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+}
+
+.kult-filters-title svg {
+    width: 14px;
+    height: 14px;
+    color: #c3ff00;
+}
+
+.kult-btn-clear {
+    background: none;
+    border: none;
+    color: #777777;
+    font-size: 10.5px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.kult-btn-clear:hover {
+    color: #c3ff00;
+}
+
+/* Grupos de filtro */
+.kult-filter-group {
+    border-bottom: 1px solid #1a1a1a;
+    padding-bottom: 20px;
+}
+
+.kult-fg-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: #e5e5e5;
+    margin-bottom: 14px;
+}
+
+.kult-fg-tag {
+    color: #666666;
+    font-size: 10px;
+}
+
+.kult-fg-tag.neon {
+    color: #c3ff00;
+}
+
+/* Checkboxes y Radios */
+.kult-check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.kult-check-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #9e9e9e;
+    cursor: pointer;
+}
+
+.kult-check-item:hover {
+    color: #ffffff;
+}
+
+.kult-check-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.kult-box-check {
+    width: 13px;
+    height: 13px;
+    border: 1px solid #3a3a3a;
+    background-color: #141414;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+
+.kult-box-check {
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.kult-box-check.active {
+    background-color: #c3ff00;
+    border-color: #c3ff00;
+}
+
+
+.kult-radio-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 1px solid #3a3a3a;
+    background-color: #141414;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.kult-radio-dot.active {
+    border-color: #c3ff00;
+}
+
+.kult-radio-dot.active::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #c3ff00;
+}
+
+.kult-count-num {
+    font-size: 10.5px;
+    color: #666666;
+}
+
+/* Botones de Talla */
+.kult-size-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+
+.kult-size-btn {
+    background-color: #141414;
+    border: 1px solid #282828;
+    color: #9e9e9e;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 8px 0;
+    cursor: pointer;
+    text-align: center;
+}
+
+.kult-size-btn:hover {
+    border-color: #555555;
+    color: #ffffff;
+}
+
+.kult-size-btn.active {
+    background-color: #c3ff00;
+    border-color: #c3ff00;
+    color: #000000;
+}
+
+/* Cuadros de Color */
+.kult-color-swatch {
+    width: 13px;
+    height: 13px;
+    border: 1px solid #383838;
+    display: inline-block;
+}
+
+/* Caja inferior de densidad textil */
+.kult-density-card {
+    background-color: #13140f;
+    border: 1px solid #262b18;
+    padding: 14px;
+}
+
+.kult-density-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.kult-density-head span:first-child {
+    color: #9e9e9e;
+}
+
+.kult-density-head span:last-child {
+    color: #c3ff00;
+}
+
+.kult-density-card p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #888888;
+}
+
+/* --- COLUMNA DERECHA: BARRA ACTIVA + GRID --- */
+.kult-products-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.kult-active-filters-bar {
+    background-color: #141414;
+    border: 1px solid #222222;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 10.5px;
+}
+
+.kult-af-label {
+    color: #777777;
+}
+
+.kult-af-chip {
+    background-color: #1c1c1c;
+    border: 1px solid #2e2e2e;
+    color: #cccccc;
+    padding: 4px 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.kult-af-chip button {
+    background: none;
+    border: none;
+    color: #777777;
+    cursor: pointer;
+    font-size: 11px;
+    padding: 0;
+}
+
+.kult-af-chip button:hover {
+    color: #c3ff00;
+}
+
+/* Grid de 3 columnas */
+.kult-products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Tarjeta individual de producto */
+.kult-prod-card {
+    background-color: #131313;
+    border: 1px solid #222222;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s;
+}
+
+.kult-prod-card:hover {
+    border-color: #444444;
+}
+
+.kult-prod-media {
+    position: relative;
+    height: 320px;
+    background-color: #1b1b1b;
+    overflow: hidden;
+}
+
+.kult-prod-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.kult-prod-code {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(13, 13, 13, 0.85);
+    border: 1px solid #2c2c2c;
+    color: #b5b5b5;
+    font-size: 9.5px;
+    padding: 3px 7px;
+}
+
+.kult-prod-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 9.5px;
+    font-weight: 800;
+    padding: 3px 7px;
+    letter-spacing: 0.3px;
+}
+
+.badge-neon {
+    background-color: #c3ff00;
+    color: #000000;
+}
+
+.badge-dark {
+    background-color: rgba(13, 13, 13, 0.88);
+    border: 1px solid #333333;
+    color: #cccccc;
+}
+
+/* Cuerpo de información de la tarjeta */
+.kult-prod-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.kult-prod-meta {
+    font-size: 10px;
+    color: #8c8c8c;
+    margin-bottom: 6px;
+}
+
+.kult-prod-meta span {
+    color: #c3ff00;
+}
+
+.kult-prod-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 6px 0;
+    line-height: 1.25;
+    text-transform: uppercase;
+}
+
+.kult-prod-desc {
+    font-size: 11.5px;
+    color: #7d7d7d;
+    margin: 0 0 16px 0;
+    line-height: 1.4;
+}
+
+.kult-prod-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-top: 12px;
+    border-top: 1px solid #1e1e1e;
+}
+
+.kult-prod-price {
+    line-height: 1.1;
+}
+
+.kult-price-val {
+    display: block;
+    font-size: 16px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.kult-price-curr {
+    font-size: 12px;
+    font-weight: 700;
+    color: #8c8c8c;
+}
+
+.kult-btn-buy {
+    background-color: #c3ff00;
+    color: #000000;
+    border: none;
+    padding: 8px 12px;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-align: left;
+    line-height: 1.15;
+    transition: background-color 0.2s;
+}
+
+.kult-btn-buy:hover {
+    background-color: #d6ff52;
+}
+
+/* Responsive */
+@media (max-width: 1150px) {
+    .kult-products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+    .kult-shop-layout {
+        grid-template-columns: 1fr;
+    }
+    .kult-filters-sidebar {
+        border-right: none;
+        border-bottom: 1px solid #1e1e1e;
+        padding-right: 0;
+        padding-bottom: 24px;
+    }
+}
+
+@media (max-width: 580px) {
+    .kult-products-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   PAGINACIÓN / CARGAR MÁS CAMISETAS
+   ========================================================= */
+
+.kult-load-more-box {
+    background-color: #141414;
+    border: 1px solid #222222;
+    padding: 36px 24px;
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 250%;
+    box-sizing: border-box;
+}
+
+.kult-load-more-box * {
+    box-sizing: border-box;
+}
+
+/* Texto de progreso superior */
+.kult-progress-text {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11px;
+    color: #8c8c8c;
+    letter-spacing: 0.6px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+
+.kult-progress-text span {
+    color: #c3ff00;
+    font-weight: 700;
+}
+
+/* Barra de progreso */
+.kult-progress-track {
+    width: 100%;
+    max-width: 380px;
+    height: 3px;
+    background-color: #262626;
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+
+.kult-progress-fill {
+    width: 25%;
+    height: 100%;
+    background-color: #c3ff00;
+    transition: width 0.3s ease;
+}
+
+/* Botón amarillo-neón */
+.kult-btn-load-more {
+    background-color: #c3ff00;
+    color: #000000;
+    border: none;
+    padding: 15px 32px;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 380px;
+    text-transform: uppercase;
+    transition: background-color 0.2s;
+}
+
+.kult-btn-load-more:hover {
+    background-color: #d6ff52;
+}
+
+/* Nota inferior de despacho */
+.kult-dispatch-note {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 10px;
+    color: #666666;
+    letter-spacing: 0.5px;
+    margin-top: 16px;
+    text-transform: uppercase;
+}
+
+/* Adaptación móvil */
+@media (max-width: 580px) {
+    .kult-btn-load-more,
+    .kult-progress-track {
+        min-width: 100%;
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+/* =========================================================
+   ESPECIFICACIONES TÉCNICAS + FOOTER COMPLETO - KULT STUDIO
+   ========================================================= */
+
+.kult-bottom-section {
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+    border-top: 1px solid #1e1e1e;
+}
+
+.kult-bottom-section * {
+    box-sizing: border-box;
+}
+
+.kult-b-mono {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+.kult-b-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* --- BLOQUE 1: 3 TARJETAS DE ESPECIFICACIÓN --- */
+.kult-specs-cards-wrap {
+    padding: 48px 0;
+    border-bottom: 1px solid #1e1e1e;
+}
+
+.kult-specs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kult-spec-card {
+    background-color: #141414;
+    border: 1px solid #242424;
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.kult-spec-tag {
+    color: #c3ff00;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.kult-spec-title {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.25;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.kult-spec-desc {
+    color: #8c8c8c;
+    font-size: 12px;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* --- BLOQUE 2: NEWSLETTER (SUBSCRIBE TO DROP 05) --- */
+.kult-nl-wrap {
+    padding: 48px 0;
+    border-bottom: 1px solid #1e1e1e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.kult-nl-info {
+    max-width: 520px;
+}
+
+.kult-nl-eyebrow {
+    color: #c3ff00;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.kult-nl-title {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.kult-nl-text {
+    color: #8c8c8c;
+    font-size: 12.5px;
+    line-height: 1.55;
+    margin: 0;
+}
+
+.kult-nl-form {
+    display: flex;
+    align-items: stretch;
+}
+
+.kult-nl-input {
+    background-color: #141414;
+    border: 1px solid #282828;
+    border-right: none;
+    color: #ffffff;
+    padding: 13px 16px;
+    font-size: 11px;
+    width: 260px;
+    outline: none;
+    letter-spacing: 0.5px;
+}
+
+.kult-nl-input::placeholder {
+    color: #666666;
+}
+
+.kult-nl-input:focus {
+    border-color: #c3ff00;
+}
+
+.kult-nl-btn {
+    background-color: #c3ff00;
+    color: #000000;
+    border: none;
+    padding: 13px 24px;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s;
+}
+
+.kult-nl-btn:hover {
+    background-color: #d6ff52;
+}
+
+/* --- BLOQUE 3: 4 COLUMNAS DEL FOOTER --- */
+.kult-footer-cols {
+    padding: 48px 0;
+    border-bottom: 1px solid #1e1e1e;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.2fr;
+    gap: 40px;
+}
+
+.kult-f-logo {
+    font-size: 15px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 14px 0;
+    letter-spacing: 0.5px;
+}
+
+.kult-f-logo span {
+    color: #777777;
+    font-weight: 500;
+}
+
+.kult-f-about {
+    color: #8c8c8c;
+    font-size: 12px;
+    line-height: 1.6;
+    max-width: 330px;
+    margin: 0 0 20px 0;
+}
+
+.kult-f-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.kult-badge-cert-neon {
+    border: 1px solid rgba(195, 255, 0, 0.35);
+    background-color: rgba(195, 255, 0, 0.05);
+    color: #c3ff00;
+    font-size: 10px;
+    padding: 5px 10px;
+    letter-spacing: 0.4px;
+}
+
+.kult-badge-cert-gray {
+    border: 1px solid #282828;
+    background-color: #141414;
+    color: #888888;
+    font-size: 10px;
+    padding: 5px 10px;
+    letter-spacing: 0.4px;
+}
+
+.kult-col-heading {
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    margin: 0 0 18px 0;
+    text-transform: uppercase;
+}
+
+.kult-col-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.kult-col-list a {
+    color: #8c8c8c;
+    text-decoration: none;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.kult-col-list a:hover {
+    color: #c3ff00;
+}
+
+.kult-ext-tag {
+    color: #555555;
+    font-size: 10px;
+}
+
+/* --- BLOQUE 4: BARRA INFERIOR --- */
+.kult-bottom-bar {
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 10.5px;
+    color: #666666;
+}
+
+.kult-copy-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.kult-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #555555;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.kult-copy-neon {
+    color: #8fa83b;
+}
+
+.kult-bottom-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.kult-official-box {
+    border: 1px solid rgba(195, 255, 0, 0.35);
+    background-color: rgba(195, 255, 0, 0.04);
+    color: #c3ff00;
+    padding: 7px 14px;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+}
+
+.kult-sec-pill {
+    border: 1px solid #262626;
+    background-color: #131313;
+    color: #888888;
+    padding: 6px 10px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1.2;
+}
+
+.kult-sec-pill svg {
+    width: 12px;
+    height: 12px;
+    color: #c3ff00;
+    flex-shrink: 0;
+}
+
+/* Adaptación móvil */
+@media (max-width: 960px) {
+    .kult-specs-grid {
+        grid-template-columns: 1fr;
+    }
+    .kult-footer-cols {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .kult-footer-cols {
+        grid-template-columns: 1fr;
+    }
+    .kult-nl-form,
+    .kult-nl-input {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* Fuerza a que la sección inferior ocupe todo el ancho de la página */
+.kult-bottom-section {
+    display: block;
+    width: 100%;
+    clear: both;
+    grid-column: 1 / -1;
+}
+
+.kult-b-container {
+    max-width: 100%;
+    width: 100%;
+    padding: 0 32px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   KULT STUDIO // LAB - ANIMACIONES Y MOVIMIENTO DE FILTROS
+   ========================================================== */
+
+/* 1. ANIMACIÓN DE PULSO NEÓN AL ACTIVAR (.active) */
+@keyframes kultSelectPulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(195, 255, 0, 0.75);
+    }
+    45% {
+        transform: scale(1.22);
+        box-shadow: 0 0 0 8px rgba(195, 255, 0, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(195, 255, 0, 0);
+    }
+}
+
+/* 2. ANIMACIÓN DE ENTRADA PARA LOS CHIPS SUPERIORES */
+@keyframes kultChipSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-14px) scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* 3. MOVIMIENTO EN OPCIONES DEL SIDEBAR (HOVER Y CLIC) */
+.kult-check-item {
+    cursor: pointer;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease;
+}
+
+.kult-check-item:hover {
+    transform: translateX(6px);
+    color: #ffffff;
+}
+
+.kult-check-item:active {
+    transform: translateX(2px) scale(0.98);
+}
+
+/* 4. MOVIMIENTO EN CASILLAS, COLORES Y RADIOS AL SELECCIONAR */
+.kult-box-check,
+.kult-color-swatch,
+.kult-radio-dot {
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.kult-box-check.active,
+.kult-color-swatch.active,
+.kult-radio-dot.active {
+    animation: kultSelectPulse 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 5. MOVIMIENTO EN BOTONES DE TALLA (XS, S, M, L, XL, XXL) */
+.kult-size-btn {
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.kult-size-btn:hover {
+    transform: translateY(-2px);
+}
+
+.kult-size-btn:active {
+    transform: scale(0.9);
+}
+
+.kult-size-btn.active {
+    animation: kultSelectPulse 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 6. MOVIMIENTO EN LOS CHIPS DE FILTROS ACTIVOS */
+.kult-af-chip {
+    animation: kultChipSlideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.kult-af-chip:hover {
+    transform: translateY(-2px);
+}
+
+.kult-af-chip button {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.kult-af-chip button:hover {
+    transform: rotate(90deg) scale(1.2);
+}
+
+/* 7. MOVIMIENTO EN TARJETAS DE CAMISETAS */
+.kult-prod-card {
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.kult-prod-card:hover {
+    transform: translateY(-6px);
+}
+
+.kult-prod-media img {
+    transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kult-prod-card:hover .kult-prod-media img {
+    transform: scale(1.06);
+}
+
+
+
+
+
+
+
+
+
+
+
